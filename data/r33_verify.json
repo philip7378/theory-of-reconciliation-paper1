@@ -1,0 +1,550 @@
+{
+ "phaseA": {
+  "arrow_identity_residual": 7.671793734223694e-16,
+  "split_residual": 1.039488604322761e-16,
+  "J_on_ker_norm": 0.9128709291752765,
+  "Lambda_on_ker_norm": 0.9128709291752766
+ },
+ "ladder": {
+  "2": {
+   "leak_singular_values": [
+    8.952037188490393e-16,
+    2.2843478962555847e-16
+   ],
+   "leak_ev_criterion": 6.280369834735101e-16,
+   "leak_subspace_min_sv": 2.2843478962555847e-16,
+   "mu_min": -8.01234452659817e-18,
+   "mu_detail_worst": [
+    [
+     -1.9999999999999996,
+     1,
+     -8.01234452659817e-18
+    ],
+    [
+     -1.0,
+     1,
+     3.697785493223493e-32
+    ],
+    [
+     0.9999999999999993,
+     1,
+     0.9999999999999991
+    ]
+   ],
+   "onK_compression": [
+    -1.9999999999999998,
+    -1.0
+   ],
+   "onK_closed_form": [
+    -2.0,
+    -1.0
+   ]
+  },
+  "3": {
+   "leak_singular_values": [
+    0.6388765649999407,
+    2.347918300123194e-15
+   ],
+   "leak_ev_criterion": 2.3921377574803994e-15,
+   "leak_subspace_min_sv": 2.347918300123194e-15,
+   "mu_min": -2.832791573980234e-17,
+   "mu_detail_worst": [
+    [
+     -1.9999999999999993,
+     1,
+     -2.832791573980234e-17
+    ],
+    [
+     -2.999999999999999,
+     1,
+     0.05555555555555551
+    ],
+    [
+     -1.0,
+     2,
+     0.4999999999999999
+    ]
+   ],
+   "onK_compression": [
+    -2.8571428571428594,
+    -2.0000000000000018
+   ],
+   "onK_closed_form": [
+    -2.857142857142857,
+    -2.0
+   ]
+  },
+  "4": {
+   "leak_singular_values": [
+    1.030157507275426,
+    0.7000000000000006
+   ],
+   "leak_ev_criterion": 0.7000000000000005,
+   "leak_subspace_min_sv": 0.7000000000000006,
+   "mu_min": 0.0677391622365598,
+   "mu_detail_worst": [
+    [
+     -4.13658152134851,
+     1,
+     0.0677391622365598
+    ],
+    [
+     -4.645751311064592,
+     1,
+     0.12651738890550326
+    ],
+    [
+     -2.2405659196071452,
+     1,
+     0.4221360115777973
+    ]
+   ],
+   "onK_compression": [
+    -4.2857142857142865,
+    -3.9000000000000026
+   ],
+   "onK_closed_form": [
+    -4.285714285714286,
+    -3.9
+   ]
+  },
+  "5": {
+   "leak_singular_values": [
+    1.026915394319071,
+    0.6000000000000001
+   ],
+   "leak_ev_criterion": 0.6000000000000001,
+   "leak_subspace_min_sv": 0.6000000000000001,
+   "mu_min": 0.03262082948280136,
+   "mu_detail_worst": [
+    [
+     -5.283567054905851,
+     1,
+     0.03262082948280136
+    ],
+    [
+     -5.83021252277083,
+     1,
+     0.14562836056149192
+    ],
+    [
+     -4.405261860084173,
+     1,
+     0.46179282489418344
+    ]
+   ],
+   "onK_compression": [
+    -5.377049180327873,
+    -5.200000000000002
+   ],
+   "onK_closed_form": [
+    -5.3770491803278695,
+    -5.2
+   ]
+  },
+  "6": {
+   "leak_singular_values": [
+    1.2028810706783037,
+    0.9986103132163804
+   ],
+   "leak_ev_criterion": 0.9986103132163803,
+   "leak_subspace_min_sv": 0.9986103132163804,
+   "mu_min": 0.14665066508991365,
+   "mu_detail_worst": [
+    [
+     -7.062489410772546,
+     1,
+     0.14665066508991365
+    ],
+    [
+     -7.3702749694246075,
+     1,
+     0.21313221674712124
+    ],
+    [
+     -5.651416417646782,
+     1,
+     0.41108012631766366
+    ]
+   ],
+   "onK_compression": [
+    -6.72131147540983,
+    -6.6483516483516425
+   ],
+   "onK_closed_form": [
+    -6.721311475409836,
+    -6.648351648351648
+   ]
+  },
+  "7": {
+   "leak_singular_values": [
+    1.1818019500981838,
+    1.0688190255637646
+   ],
+   "leak_ev_criterion": 1.0688190255637644,
+   "leak_subspace_min_sv": 1.0688190255637646,
+   "mu_min": 0.10898440786257518,
+   "mu_detail_worst": [
+    [
+     -8.303576417496943,
+     1,
+     0.10898440786257518
+    ],
+    [
+     -8.634531982706186,
+     1,
+     0.2230845581605448
+    ],
+    [
+     -7.523851062985214,
+     1,
+     0.4967788947393954
+    ]
+   ],
+   "onK_compression": [
+    -8.007312614259591,
+    -7.978021978021972
+   ],
+   "onK_closed_form": [
+    -8.007312614259597,
+    -7.978021978021978
+   ]
+  },
+  "8": {
+   "leak_singular_values": [
+    1.2848941640372655,
+    1.2343843162059311
+   ],
+   "leak_ev_criterion": 1.2343843162059311,
+   "leak_subspace_min_sv": 1.2343843162059311,
+   "mu_min": 0.21990653406692645,
+   "mu_detail_worst": [
+    [
+     -9.922758548320134,
+     1,
+     0.21990653406692645
+    ],
+    [
+     -10.124637222358892,
+     1,
+     0.2853364595390694
+    ],
+    [
+     -8.804382930072926,
+     1,
+     0.45690681825099155
+    ]
+   ],
+   "onK_compression": [
+    -9.341864716636211,
+    -9.330487804878063
+   ],
+   "onK_closed_form": [
+    -9.341864716636197,
+    -9.330487804878048
+   ]
+  }
+ },
+ "results": [
+  {
+   "name": "A: P2 idempotent residual",
+   "value": 5.530259263078839e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: P2 trace",
+   "value": 4.999999999999999,
+   "expected": 5.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: P1 trace",
+   "value": 2.9999999999999987,
+   "expected": 3.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: C_b = (1/24)J^2(J^2-2) equals P2",
+   "value": 3.7853558335037716e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: J_q Hermitian",
+   "value": 9.205483015737869e-17,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: Lambda_q anti-Hermitian",
+   "value": 0.0,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: (J-Lambda)/sqrt2 = L^cov3",
+   "value": 1.039488604322761e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: sum(L^dag L - L L^dag) = P2 - (5/3)P1",
+   "value": 1.397735073462211e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: arrow = -sum[J_q, Lambda_q]",
+   "value": 7.671793734223694e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: each part alone norm-balanced",
+   "value": 7.457293553574342e-17,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: (J-Lambda)|_ker = 0",
+   "value": 5.570171510865234e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "A: ||J_z|_ker||_F = sqrt(5/6)",
+   "value": 0.9128709291752765,
+   "expected": 0.9128709291752769,
+   "status": "PASS"
+  },
+  {
+   "name": "A: ||Lambda_z|_ker||_F = sqrt(5/6)",
+   "value": 0.9128709291752766,
+   "expected": 0.9128709291752769,
+   "status": "PASS"
+  },
+  {
+   "name": "A: spectral ||J_z|_ker||_2 = 1/sqrt3",
+   "value": 0.5773502691896255,
+   "expected": 0.5773502691896258,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=2)",
+   "value": 2.220446049250313e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=3)",
+   "value": 7.0,
+   "expected": 7.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=3)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=3)",
+   "value": 2.3921377574803994e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: mu_min (N=3)",
+   "value": -2.832791573980234e-17,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=3)",
+   "value": 2.220446049250313e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=4)",
+   "value": 19.0,
+   "expected": 19.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=4)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=4)",
+   "value": 0.7000000000000005,
+   "expected": 0.7,
+   "status": "PASS"
+  },
+  {
+   "name": "B: mu_min (N=4)",
+   "value": 0.0677391622365598,
+   "expected": 0.067739,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=4)",
+   "value": 2.6645352591003757e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=5)",
+   "value": 51.0,
+   "expected": 51.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=5)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=5)",
+   "value": 0.6000000000000001,
+   "expected": 0.6,
+   "status": "PASS"
+  },
+  {
+   "name": "B: mu_min (N=5)",
+   "value": 0.03262082948280136,
+   "expected": 0.032621,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=5)",
+   "value": 3.552713678800501e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=6)",
+   "value": 141.0,
+   "expected": 141.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=6)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=6)",
+   "value": 0.9986103132163803,
+   "expected": 0.99861,
+   "status": "PASS"
+  },
+  {
+   "name": "B: mu_min (N=6)",
+   "value": 0.14665066508991365,
+   "expected": 0.146651,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=6)",
+   "value": 6.217248937900877e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=7)",
+   "value": 393.0,
+   "expected": 393.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=7)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=7)",
+   "value": 1.0688190255637644,
+   "expected": 1.068819,
+   "status": "PASS"
+  },
+  {
+   "name": "B: struck r3.3/r3.5 leak 0.8221 refuted (N=7)",
+   "value": 1.0688190255637644,
+   "expected": 0.8221,
+   "status": "STRUCK"
+  },
+  {
+   "name": "B: mu_min (N=7)",
+   "value": 0.10898440786257518,
+   "expected": 0.108984,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=7)",
+   "value": 6.217248937900877e-15,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim S^z=0 (N=8)",
+   "value": 1107.0,
+   "expected": 1107.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K cap S^z=0 (N=8)",
+   "value": 2.0,
+   "expected": 2.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: T-MISMATCH leak eigvec criterion (N=8)",
+   "value": 1.2343843162059311,
+   "expected": 1.234384,
+   "status": "PASS"
+  },
+  {
+   "name": "B: struck r3.3/r3.5 leak 1.1408 refuted (N=8)",
+   "value": 1.2343843162059311,
+   "expected": 1.1408,
+   "status": "STRUCK"
+  },
+  {
+   "name": "B: mu_min (N=8)",
+   "value": 0.21990653406692645,
+   "expected": 0.219907,
+   "status": "PASS"
+  },
+  {
+   "name": "C: on-K closed forms (N=8)",
+   "value": 1.4210854715202004e-14,
+   "expected": 0.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: dim K_N full space (N=4)",
+   "value": 4.0,
+   "expected": 4.0,
+   "status": "PASS"
+  },
+  {
+   "name": "B: ||[H_XXX, P_K]||_F = 2.25 (N=4)",
+   "value": 2.2499886621029552,
+   "expected": 2.25,
+   "status": "PASS"
+  },
+  {
+   "name": "B: L annihilates K_N (N=4)",
+   "value": 9.086831192414371e-16,
+   "expected": 0.0,
+   "status": "PASS"
+  }
+ ]
+}

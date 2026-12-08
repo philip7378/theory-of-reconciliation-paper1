@@ -1,0 +1,299 @@
+\section{The Algebraic Stage}
+\label{sec:algebra}
+
+\paragraph{Substrate, derived from two primitives.}
+Let $\alg=M_3(\mathbb{C})^{\otimes N}$ be the associative unital
+$*$-algebra of an open chain (the one-dimensional graph, nearest
+neighbor bonds), carrying the local spin generators $\bm{S}_i$ with
+$\bm{S}_i^2=2\,\mathbb{1}$ (spin $1$, full $\mathrm{SU}(2)$
+covariance). The scope of Theorem~\ref{th:zero} below is exactly
+these inputs: a one-dimensional open chain, $\mathrm{SU}(2)$
+covariance, and the composition rule that the kernel of the composed
+system is built from the bond kernels
+($K_b=V_0\oplus V_S$ at $S=1$); none of its conclusions are claimed
+for higher-dimensional graphs, for covariance groups other than
+$\mathrm{SU}(2)$, or for alternative composition rules. Two
+primitives enter and
+nothing else: the algebra, and the Initial Zero Condition---the
+reference requirement of zero net relational defect,
+$\bm{J}_{\mathrm{tot}}=0$. The spin and the constraint family are then
+not model choices but theorems (Theorem~\ref{th:zero} below):
+monogamy forbids enforcing pairwise $J_b=0$ directly, closure
+selects $S=1$, and the violation detector of the zero-or-closure
+condition is $C_b=\tfrac{1}{24}\bm{J}_b^2(\bm{J}_b^2-2\,\mathbb{1})$,
+which \emph{is} the rank-5 projector onto the total spin $J{=}2$
+sector of the bond $(b,b{+}1)$. In the $SS$ parametrization
+($SS=\bm{S}_b\!\cdot\!\bm{S}_{b+1}=\tfrac12\bm{J}_b^2-2\,\mathbb{1}$,
+spectrum $\{1^{(5)},-1^{(3)},-2^{(1)}\}$ on
+$\mathbb{C}^3\otimes\mathbb{C}^3=V_2\oplus V_1\oplus V_0$):
+\begin{equation}
+P^{(2)} = \tfrac{1}{6}(SS+\mathbb{1})(SS+2\,\mathbb{1}),\quad
+P^{(1)} = -\tfrac{1}{2}(SS-\mathbb{1})(SS+2\,\mathbb{1}),\quad
+P^{(0)} = \tfrac{1}{3}(SS-\mathbb{1})(SS+\mathbb{1}).
+\end{equation}
+The three projectors are simultaneously idempotent and complete to machine
+precision (residuals $\le 4.4\times10^{-16}$; certificate T2-series),
+and $6\,P^{(2)}$ has integer entries---the fact that makes
+integer-exact verification possible (App.~\ref{app:method}).
+
+\begin{theorem}[Zero-Closure derivation of the stage and the
+constraint]\label{th:zero}
+From the algebra with local spin-$S$ generators and the Initial Zero
+Condition $\bm{J}=0$:
+\begin{enumerate}[leftmargin=2.2em,itemsep=1pt]
+\item[\textup{(i)}] \emph{Monogamy no-go.} Enforcing pairwise
+$J_b=0$ on every bond has no state already at three sites: at
+$S=\tfrac12$, $\ker P_{01}^{(1)}\cap\ker P_{12}^{(1)}=\{0\}$ and
+$\min\operatorname{spec}(P_{01}^{(1)}+P_{12}^{(1)})=\tfrac12$
+(certificate Z1). A strictly pairwise zero condition is
+inconsistent.
+\item[\textup{(ii)}] \emph{Closure selects $S=1$.} For the zero
+condition to survive composition, a bond must either satisfy
+$J_b=0$ or close back into the single-site algebra
+($\bm{J}_b^2=\bm{S}_i^2$, the pair acting as one effective site).
+The closure sector $J_b=S$ exists in $S\otimes S$ iff $S$ is an
+integer $\ge1$; $S=1$ is the minimal such spin and the unique one
+whose violation space is a \emph{single} sector (certificate Z2:
+at $S=2,3$ the violation space fragments into three or more
+sectors, admitting no single-projector constraint).
+\item[\textup{(iii)}] \emph{The constraint is the violation
+detector.} On the spin-1 pair,
+$C_b=\tfrac{1}{24}\bm{J}_b^2(\bm{J}_b^2-2\,\mathbb{1})$ is the
+unique idempotent multiple of the zero-or-closure violation
+polynomial and equals $P_b^{(2)}$ exactly ($4.4\times10^{-16}$,
+certificate Z3); $\ker C_b=V_0\oplus V_1$ with
+$\operatorname{spec}(\bm{J}_b^2|_{\ker C_b})=\{0,2\}$
+(certificate Z4).
+\item[\textup{(iv)}] \emph{The bridge is forced.} A $J_b=1$ pair
+can be neutralized to $J_{\mathrm{tot}}=0$ by one adjacent site
+($1\otimes1\supset0$; certificate Z5), while a $J_b=2$ pair never
+can ($2\otimes1=\{1,2,3\}\not\ni0$). Excluding the bridge and
+keeping the violation ($K_b=V_0\oplus V_2$) admits the
+ferromagnet, $J_{\mathrm{tot}}=N$, for every $N$
+(certificate Z6)---the runaway; keeping the bridge
+($K_b=V_0\oplus V_1=\ker P_b^{(2)}$) caps
+$J_{\mathrm{tot}}\le1$ on the common kernel.
+\end{enumerate}
+\end{theorem}
+
+\noindent The AKLT projector is thus not imported: given
+$(\alg,\,\bm{J}{=}0)$, it is the unique local restriction that (a)
+contains the two-site singlet, (b) survives multi-site composition,
+and (c) excludes exactly the states that cannot be re-neutralized to
+zero by their neighbors. What remains a genuine input is the Initial
+Zero Condition itself (Sec.~\ref{sec:claims} grades this); the
+constraint family, the spin, and---by the Peirce/K-blindness results
+below---the shape of reconciliation are derived.
+
+\paragraph{Kernel.}
+The constraint family $\{\Pb\}_{b=0}^{N-2}$ is frustration-free: the
+global kernel
+$\Ker_N=\bigcap_b\ker\Pb$ is four-dimensional for every $N\ge 2$ and is
+spanned \emph{exactly} by the two-component integer valence-bond basis
+$W_0+\sqrt2\,W_1$ (the AKLT edge-singlet space~\cite{aklt}). The
+existence criterion is algebraic: $\Ker_N\neq\{0\}$ iff
+$\mathbb{1}\notin L(C)$, the left ideal generated by the constraints,
+iff there is a state annihilating every $C_\alpha^2$. The four-step
+strength ladder of physicality notions (quadratic vanishing $\
+\subset$ linear-ideal annihilation $\subset$ ideal-null physicality
+$\subset$ GNS kernel) is strict, with explicit finite counterexamples at
+each step; the framework's states live at the strongest rung. These are
+algebraic facts, machine-certified at integer exactness
+(certificate T1a: $M_6 W_0=M_6 W_1=0$ in int64 arithmetic, residual
+exactly $0$).
+
+\paragraph{The Peirce partition.}
+Relative to the global kernel projector
+$P_{\Ker}=\sum_{\alpha,\omega}|\psi_{\alpha\omega}\rangle
+\langle\psi_{\alpha\omega}|$, the algebra decomposes into Peirce
+blocks~\cite{peirce}
+\begin{equation}
+\alg = V_0 \oplus V_{1/2} \oplus V_1,\qquad
+V_0=P_{\Ker^\perp}\alg P_{\Ker^\perp},\quad
+V_{1/2}=P_{\Ker^\perp}\alg P_{\Ker}\oplus P_{\Ker}\alg P_{\Ker^\perp},
+\quad V_1=P_{\Ker}\alg P_{\Ker}.
+\end{equation}
+$V_0$ is the \emph{kinematical stage}: every operator built inside the
+constraint algebra commutes with $P_{\Ker}$. $V_{1/2}\cup V_1$ is the
+\emph{dynamical engine}: only off-kernel content can move weight
+between $\Ker$ and $\Ker^\perp$. The next section proves that $V_0$
+alone is dead---and that ``alone'' includes every polynomial, every
+commutator, and every stacked second layer of the constraints.
+
+\paragraph{Directional asymmetry of the two links.}
+On self-adjoint $A,B$ the split~(\ref{eq:split}) is orthogonal in the
+Hilbert--Schmidt inner product (certificate T2d: $|\operatorname{Tr}(
+(A\circ B)^\dagger[A,B])|=0$ exactly). The Lie bracket is an exact
+derivation of the Jordan product,
+$[A,B\circ C]-[A,B]\circ C-B\circ[A,C]\equiv0$ (sealed at
+$5.6\times10^{-17}$), while the converse fails by the exact
+derivation-obstruction residual
+$A\circ[B,C]-[A\circ B,C]-[B,A\circ C]\equiv CAB-BAC\neq0$, with the
+six-dimensional $\mathbb{C}[S_3]$ trilinear obstruction classification
+and the Amputation Theorem (unitality + associativity of
+$\alpha AB+\beta BA$ forces $\beta\in\{0,1\}$) closing the door on
+symmetrized repairs. Transport is exactly compatible with
+reconciliation; reconciliation is not exactly compatible with transport.
+That asymmetry is the algebraic seed of irreversible temporal
+ordering---the onset of operational time without an external
+time-direction rail---developed in Sec.~\ref{sec:nogo5}.
+
+\subsection{Scope: What Forces Dynamics, and What Does Not}
+\label{sec:scope}
+
+\paragraph{The definitional move.}
+The physical states are the constraint-satisfying sector:
+$\omega(\hat C_b^2)=0$ strictly, every bond. A state with
+$\omega(\hat M)>0$ is \emph{on its way to physicality}; its dynamics
+is its reconciliation. Three structural facts scope the claim.
+
+\paragraph{(i) Generic states are burdened.}
+$\Ker_N$ is 4-dimensional in $3^N$: a generic state's kernel overlap
+is $4/3^N\to0$. The static kernel $\Ker_N$---the zero-dynamics,
+zero-burden state subspace, not a spatial location---is the
+measure-zero exception, not the model.
+
+\paragraph{(ii) Reconciling one bond disturbs its neighbor.}
+\begin{theorem}[Local spillover]\label{th:spillover}
+When bond $b$ reconciles through Link 1, it lands on the local
+triplet space $P_b^{(1)}$---which does not commute with the
+neighbor's constraint:
+$\|[P_0^{(1)},P_1^{(2)}]\|_F^2=\tfrac{10}{3}$ (the commutator
+norm-squared; certificate S2a). The spillover operator
+$W_{1\leftarrow0}=\sum_q L_{0,q}^\dagger P_1^{(2)}L_{0,q}$ has, on
+the entire 15-dimensional violation subspace
+$\operatorname{ran}P_0^{(2)}$, full rank with exact rational
+spectrum $\{(\tfrac{7}{36})^{\times3},(\tfrac12)^{\times5},
+(\tfrac34)^{\times7}\}$ (dev $\le3.3\times10^{-16}$, certificate
+S2b); on the neighbor-satisfied subspace
+$\ker P_1^{(2)}\ominus\Ker_3$ the ratio of induced to reconciled
+violation has eigenvalues $\{\tfrac{7}{36}\ (J{=}1),
+\tfrac12\ (J{=}2)\}$ (certificate S2c).
+\end{theorem}
+No state reconciles bond $b$ without creating strictly positive
+violation on $b\pm1$; the cascade cannot halt mid-chain.
+
+\paragraph{The two parts and the arrow (r3.2).}
+Inside each directed product of Theorem~\ref{th:sandwich} the
+split~(\ref{eq:split}) gives a Hermitian \emph{Jordan part}
+$J_q=\tfrac12[(\mathbb{1}-P)X_qP+PX_q(\mathbb{1}-P)]$
+(direction-neutral) and an anti-Hermitian \emph{Lie part}
+$\Lambda_q=\tfrac12[P,X_q]$ (carries the direction), whose difference
+is the cov3 jump: $L_q=(J_q-\Lambda_q)/\sqrt2$ (machine-certified
+$2.2\times10^{-16}$; certificate r32-A). Each pure part alone is
+net-balanced---$\sum_q[J_q^\dagger J_q-J_qJ_q^\dagger]=0$ and
+likewise for $\Lambda$, structurally, by Hermiticity---and neither
+alone is one-way: flipping the sign of $\Lambda_q$ exchanges
+$L_q$ with $L_q^\dagger$ (reconciling $\leftrightarrow$
+un-reconciling). The one-way irreversibility of the composite
+reconciliation is \emph{carried by the commutator of the parts}---a
+general Hermitian/skew-Hermitian identity
+$L^\dagger L-LL^\dagger=-[J,\Lambda]$ whose spin-1 content is its
+evaluation in Eq.~(\ref{eq:arrow}):
+\begin{equation}
+\sum_q\big(L_q^\dagger L_q-L_qL_q^\dagger\big)
+\;=\;P_b^{(2)}-\tfrac53P_b^{(1)}
+\;=\;-\sum_q[J_q,\Lambda_q],
+\label{eq:arrow}
+\end{equation}
+certified to $8.9\times10^{-16}$ (certificate r32-A). The kernel is
+where the parts \emph{agree}: on $\ker P_b^{(2)}$ one has
+$J_q\psi=\Lambda_q\psi$ (each part still acts nontrivially on the
+$J{=}1$ content, norm $0.913$; only their difference vanishes), so
+$L_q\psi=0$ and the reconciled past is frozen; off the kernel the
+parts disagree, and their disagreement is the active present. At
+chain level every bond's jump annihilates $\Ker_N$ exactly
+($1.2\times10^{-16}$, $N{=}4,5$), and the transport probe does not
+commute with the kernel projector, $\|[H_{\mathrm{XXX}},P_\Ker]\|_F
+=\sqrt{12403/2450}\approx2.249989$ at $N{=}4$ (r3.7 exact surd,
+certificate r32-A)---the two facts whose
+consequences No-Go~V tracks (Sec.~\ref{sec:nogo5}).
+
+\paragraph{(iii) The needle tests: what Link 1 alone does, and does
+not, do.}
+The critic's decisive experiment---\emph{does burden propagate with
+zero Hamiltonian?}---was run twice, in two independent engines, and
+adjudicated in revision r3/r3.1. The outcome is preparation-class
+dependent, and both classes are now mapped exactly.
+\emph{Point-defect class} (bond 0 violated, sites $1..5$ in $\Ker_5$;
+r2 engine, two-anchor calibrated): the per-bond burden peaks arrive
+sequentially, $t_{\mathrm{peak}}=0\to2.5\to3.5\to6.5\to11.0$
+(calibrated units)---\textbf{ordered arrivals with no Hamiltonian at
+all}. The r2 engine's superoperator has since been shown to carry a
+conjugation defect in its jump-term assembly
+($L\otimes L^\dagger$ in place of $L\otimes\bar L$; deviation
+$0.509$ from the true Lindbladian at $N=3$, the one-line fix
+matching to $1.8\times10^{-16}$), so these r2 numbers are
+graded E3-pending-rerun, not E3-certified; the ordering itself is
+robust (a point defect on an otherwise reconciled chain leaves the
+bulk bonds near zero, so the arrivals cannot permute).
+\emph{Domain-wall class} (Definition 3: $|\phi_3\rangle$ on sites
+$0..2$, product $|000\rangle$ on sites $3..5$; r3 certified engine,
+$\gamma=1$, zero fitted parameters, exact restricted dynamics): the
+burden peaks are $M_{\mathrm{pk}}=0.031791$ ($t=3.10$) and
+$0.110307$ ($t=1.49$) propagating \emph{into} the reconciled half,
+with Simpson time-integrals
+$I_b=0.228992/0.650532/1.218833/1.254765/0.992308$
+($I_1/I_2=0.5337$). An $N=8$ trajectory adjudication
+($2\times512$ quantum trajectories, $T=16$) returns the structural
+verdict \textbf{(C): no front}---the unreconciled product block
+relaxes as bulk ($t_{1/2}=0.70/0.80/0.80$, simultaneous and
+non-monotone), because locality, uniformity, and a product initial
+block force simultaneous relaxation with nothing to order the bonds.
+The front/no-front distinction is thus a property of the preparation
+class, not of the dynamics.
+\emph{Single-mismatch class} (r3.2, certified engine, exact
+restricted dynamics, $\gamma=1$, $H\equiv0$): with one bond violated
+inside an otherwise reconciled chain---the preparation
+$\rho_0\propto\sum_qL_{0,q}^\dagger\,\big(P_\Ker/4\big)\,L_{0,q}$,
+the un-reconciling map applied to the mixed kernel state, at $N{=}6$
+---Link 1 alone produces an \textbf{ordered sequential chain}: bond
+burden peaks $(t_{\mathrm{pk}},M_{\mathrm{pk}})=(0.50,0.1532)\to
+(2.35,0.0491)\to(4.15,0.0200)\to(5.50,0.0076)$, interior speed
+$1.8$ time units per bond, peak attenuation ratios
+$0.32/0.41/0.38$, total burden $1.14\to0.55\ (t{=}1)\to0.17\ (t{=}4)
+\to0.028\ (t{=}12)\to0.0045\ (t{=}20)$; the pure-singlet variant of
+the same preparation matches within $3\%$. The chain is
+\emph{local}: bonds $1$--$3$ peak at identical times and burdens at
+$N=5,6,7$ (only the last bond of each chain is edge-shifted; at
+$N{=}7$, bonds $1$--$3$ give $(0.50,0.1532)/(2.35,0.0491)/
+(4.20,0.0200)$ and bond $4$ joins the interior with the full $1.80$
+spacing, certificate r33). Verdict (C) is thereby
+\emph{rescoped to block initial data}: under block data nothing
+orders the bonds and the relaxation is bulk; under single-mismatch
+data the spillover cascade of Theorem~\ref{th:spillover} itself
+supplies the ordering, at zero Hamiltonian. Both statements are
+certified; they measure different preparation classes.
+
+\paragraph{What this does and does not establish.}
+The needle tests establish that Level-1 reconciliation dynamics are
+\emph{burden-driven}: generic initial conditions outside $\Ker$ are
+forced toward $\Ker$ asymptotically (both classes), and the wake
+into an adjacent reconciled region is \emph{interface-driven}: the
+cut bond starts at burden $5/9$ for every right half (the singlet's
+edge site is $\mathbb{1}/3$ and
+$\operatorname{Tr}_2 P^{(2)}_{\mathrm{cut}}=\tfrac53\mathbb{1}$,
+both exact to $2\times10^{-16}$), so replacing the right half by the
+maximally mixed block moves the wake peaks by less than $1\%$
+($0.110462$ vs $0.110307$; $0.031931$ vs $0.031791$). They do
+\emph{not} establish the quantitative transfer of the rate ladder
+to the spatial profile: Link-1 wake attenuation is not a constant
+$\tfrac12$ per bond (peak ratios $0.53\to0.45\to0.36$ by depth;
+$N=6$ peak ratio $0.288$; integrated $I_0/I_1=0.352$), and the
+r2-circulated $\tfrac12$ table did not reproduce. The r3.1
+adjudication resolved that discrepancy fully: the gap was the r2
+superoperator's conjugation defect, not preparation (direct test:
+$<1\%$), not the gamma convention ($\gamma$ only rescales time),
+and not the jump operators (algebraically identical to the certified
+ones, $3\times10^{-16}$); with the single line fixed, the r2 engine
+reproduces the certified wake $0.0912$ to four digits on its own
+preparation. The $\kappa_{\mathrm{past}}\approx\tfrac12$ law of
+Thm.~\ref{th:kpast} is a property of the two-link strobed NESS, not
+of Link 1 acting alone. What sustains a finite-chain
+$\bar M>0$ steady state remains the Hermitian drive $H_T$
+(Sec.~\ref{sec:nogo5}): on a closed finite chain Link 1 alone
+drives $\langle\hat M\rangle\to0$ (the kernel is absorbing); the
+needle front is the transient that carries the approach.
+$H_T$'s status is therefore: \emph{Level-2 probe and finite-chain
+sustainer, with a Level-1 derivation an explicit open target}
+(Sec.~\ref{sec:open}).

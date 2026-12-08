@@ -1,0 +1,37 @@
+{
+  "title": "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-08",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Efiong, Philip D.",
+      "orcid": "0009-0001-8613-7969"
+    }
+  ],
+  "description": "Paper I of The Theory of Reconciliation (Part I: Algebraic Reconciliation): Associative Constraint Scaffolding, Two-Link Completion, and Universal Causal Extension Rates on a Spin-1 Valence Substrate. Includes the compiled 34-page manuscript (manuscript/main.pdf), full LaTeX sources and auto-generated macros, the 5-page analytical proof note (proofs/leak_closed_form.pdf), all 14 certified Paper I JSON datasets, and the standalone 5-script (85-check) machine-verification suite (verify_all.py). Dual-licensed: CC-BY-4.0 for manuscript, figures, documentation, and data; MIT for Python verification software.",
+  "keywords": [
+    "The Theory of Reconciliation",
+    "Algebraic Reconciliation",
+    "mathematical physics",
+    "spin-1 AKLT",
+    "associative star-algebra",
+    "Peirce decomposition",
+    "Lindblad dynamics",
+    "open quantum systems",
+    "causal extension rates",
+    "reproducible verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/philip7378/theory-of-reconciliation-paper1",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Reserved DOI: 10.5281/zenodo.24982546. Dual license: CC-BY-4.0 (manuscript, PDFs, figures, documentation, datasets) and MIT (verification scripts). Synced from Part I five-paper archive philip7378/Rcf-Theory (immutable Part I seal tag part1-v2.0-seal @ 1a0c7d3; Paper I Zenodo polish tag part1-v2.0.1-paper1-zenodo @ 3cb1fde)."
+}

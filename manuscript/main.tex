@@ -1,0 +1,152 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage[
+  hidelinks,
+  pdftitle={The Theory of Reconciliation -- Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation},
+  pdfauthor={Philip D. Efiong},
+  pdfsubject={The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper I}
+]{hyperref}
+\usepackage[numbers]{natbib}
+\usepackage{enumitem}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\emergencystretch}{2em}
+
+\input{numbers}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{nogo}{No-Go}
+\renewcommand{\thenogo}{\Roman{nogo}}
+
+\newcommand{\Ker}{\mathrm{K}}
+\newcommand{\alg}{\mathcal{A}}
+\newcommand{\linkj}{\ensuremath{J}}
+\newcommand{\linkc}{\ensuremath{\tfrac{1}{2}\Delta}}
+\newcommand{\Pb}{P^{(2)}_b}
+\newcommand{\Po}{P^{(1)}_b}
+\newcommand{\cov}{L^{\mathrm{cov3}}_{b,q}}
+\newcommand{\smean}{s_{\mathrm{mean}}}
+
+\title{\bf The Theory of Reconciliation\\[3pt]
+{\large Part I: Algebraic Reconciliation --- Paper I}\\[6pt]
+The Algebra of Reconciliation:\\
+Associative Constraint Scaffolding, Two-Link Completion, and\\
+Universal Causal Extension Rates on a Spin-1 Valence Substrate}
+\author{Philip D. Efiong}
+\date{December 2026\\[4pt]
+{\small ORCID: \href{https://orcid.org/0009-0001-8613-7969}{\texttt{0009-0001-8613-7969}}
+\quad$\cdot$\quad
+DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/zenodo.24982546}}}}
+
+\begin{document}
+\maketitle
+\vspace{-2em}
+
+\begin{abstract}
+\noindent Standard formulations of physics take dynamics and time as
+primitive: a Hamiltonian, a Lagrangian, or a measurement postulate is
+supplied inside a background arena, and consequences are derived within
+it. \emph{The Theory of Reconciliation} (Part~I: \emph{Algebraic
+Reconciliation}, Papers~I--V) develops the opposite direction.
+Reconciliation is defined as \emph{irreversible directed ordering}, not
+alignment: Lie (causal) link structure acting on Jordan (correlational)
+link structure via one-way transitions with vanishing reverse amplitudes
+($P^{(2)}\to P^{(1)}$) to establish directed relational order across
+joined links---the relational onset of operational time before any
+background clock or spatial container exists. Starting from two
+structural inputs---an associative unital $*$-algebra with local spin
+generators and the Initial Zero Condition (itemized operationally across
+the Six-Row Primitive and Selection Ledger of Sec.~\ref{sec:ledger})---the
+framework derives the minimal valence substrate ($S=1$) and local
+violation projector $P_b^{(2)}$ (Theorem~\ref{th:zero}), establishes that
+a mixing dynamics must act whenever reconciliation is imposed (with
+generic states driven toward the absorbing kernel $\Ker_N$ and the
+Level-1 origin of the finite-chain sustaining drive $H_T$ registered as
+open target O-0), derives the unique two-link generator architecture, and
+proves its rate structure: operator-blind extension rates
+$r=(1,\tfrac{2}{3},\tfrac{1}{3})$ and local saturation
+$\Gamma_{\mathrm{sat}}=1$ (both $E4$ machine-verified), accompanied by
+the strobed NESS ladder law $\kappa_{\mathrm{past}}=\tfrac{1}{2}$ ($E3$
+measured; Sec.~\ref{sec:claims}). Six No-Go theorems, each a documented
+dead end from the research arc, eliminate every natural single-layer,
+single-link, and static alternative. All exact claims carry standalone
+machine certificates with stated residuals; all measured claims carry
+sealed solver acceptance. The framework makes no current numerical
+prediction distinguishing it empirically from effective field theory at
+measured scales; its claim is foundational---the algebraic derivation of
+substrate, constraint, generator shape, and causal rate structure.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\input{sec1_intro}
+\input{sec2_algebra}
+\input{sec3_nogo1}
+\input{sec4_nogo2}
+\input{sec5_nogo3}
+\input{sec6_nogo4}
+\input{sec7_rates}
+\input{sec8_nogo5_time}
+\input{sec9_nogo6_split}
+\input{sec10_claims}
+\input{sec11_open}
+
+\appendix
+\input{appA_register}
+\input{appB_method}
+
+\bibliographystyle{plainnat}
+\begin{thebibliography}{9}
+
+\bibitem{rcf-corpus}
+P.~D. Efiong, \emph{Relational Constraints Framework (RCF)} legacy
+exploratory corpus (private frozen read-only archive
+\texttt{philip7378/Rcf-document @ 505d269}, available upon request) and
+the sealed verification register (VN, CORPUS, LAW, INFRA, T25, R3,
+r4--r10.2.1 series), 2024--2026. Machine-sealed in the private archival
+provenance repository \texttt{philip7378/artifacts-} (\texttt{main},
+including merged \texttt{t25\_seal/} and \texttt{t25\_*\_results/} from
+branch \texttt{t25-phase4} @ \texttt{ef05ca1} / tag \texttt{t25-seal};
+available upon request).
+
+\bibitem{rcf-paper1-repo}
+P.~D. Efiong, Paper~I standalone verification suite (5 executable
+scripts, 85 machine checks: 6 Zero-Closure certificates for
+Theorem~\ref{th:zero}, 29 core certificates across Theorems~2--10 and
+No-Gos~I--VI, and 50 $\mu_{\min}$/leak checks), public release
+\href{https://github.com/philip7378/theory-of-reconciliation-paper1}{\texttt{github.com/\allowbreak philip7378/\allowbreak theory-of-\allowbreak reconciliation-\allowbreak paper1}},
+DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/\allowbreak zenodo.24982546}}
+(synced from the Part~I five-paper archive \texttt{philip7378/Rcf-Theory}),
+2026.
+
+\bibitem{aklt}
+I.~Affleck, T.~Kennedy, E.~H.~Lieb, H.~Tasaki. Rigorous results on
+valence-bond ground states in periodic chains. \emph{Comm.\ Math.\
+Phys.} \textbf{115}, 477 (1988).
+
+\bibitem{jordan}
+P.~Jordan, J.~von~Neumann, E.~Wigner. On an algebraic generalization of
+the quantum mechanical formalism. \emph{Ann.\ Math.} \textbf{35}, 29
+(1934).
+
+\bibitem{lindblad}
+G.~Lindblad. On the generators of quantum dynamical semigroups.
+\emph{Comm.\ Math.\ Phys.} \textbf{48}, 119 (1976).
+
+\bibitem{peirce}
+B.~Peirce. Linear associative algebra. \emph{Am.\ J.\ Math.} \textbf{4},
+97 (1881).
+
+\end{thebibliography}
+
+\end{document}

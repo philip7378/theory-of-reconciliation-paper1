@@ -1,0 +1,144 @@
+\section{The Three-Rate Theorem of Causality}
+\label{sec:rates}
+
+This section states the framework's centerpiece: Link 2 (causality) is
+not a static operator value but a \emph{rate structure}, exact and
+operator-blind. Three rates organize everything: the local saturation
+rate, the spatial extension rates, and the past-reconciliation rate.
+
+\begin{theorem}[Landing--departure decomposition]
+\label{th:landdep}
+On every bond,
+\begin{equation}
+\bm{S}_b\!\cdot\!\bm{S}_{b+1}+2\,\mathbb{1}
+\;=\;\tfrac35\sum_q L_qL_q^\dagger
+\;+\;3\sum_q L_q^\dagger L_q
+\;=\;P^{(1)}_b+3\,P^{(2)}_b,
+\label{eq:landdep}
+\end{equation}
+with $L_q=L^{\mathrm{cov3}}_{b,q}$. The Hermitian and anti-Hermitian parts of the bond
+generator decompose the bond identity exactly
+(certificate R1: deviations $4.4\times10^{-16}$ and
+$6.7\times10^{-16}$).
+\end{theorem}
+
+\begin{theorem}[Local saturation rate $\Gamma_{\mathrm{sat}}=1$]
+\label{th:saturation}
+Under the adjoint drive $\mathrm{d}H/\mathrm{d}s=
+\mathcal{D}^{\dagger}_{\mathrm{cov3}}(H)$, the single-bond Jordan--Lie
+arrow commutator $H_{\mathrm{comm}}=\tfrac35\sum_q[J_q,\Lambda_q]
+=\Po-\tfrac35\Pb$ evolves as $\Po+\alpha(s)\Pb$ along the exact trajectory
+\begin{equation}
+\alpha(s)\;=\;1-\tfrac85\,e^{-s},
+\qquad s^*=\ln\tfrac85 \quad(\alpha(s^*)=0),
+\label{eq:alpha}
+\end{equation}
+carrying the bare arrow commutator ($\alpha(0)=-\tfrac35$) through the
+landing operator $\Po$ into the positive-$\alpha$ Casimir regime
+($\alpha(\infty)=+1$) while conserving $V_1(s)\equiv V_1(0)$ and
+heat-damping off-diagonal $V_{1/2}$ operators (including
+$-i[\Pb,\bm{X}]$) at exact rate $-\tfrac12$,
+$V_{1/2}(s)=e^{-s/2}V_{1/2}(0)$. On the $81$-dimensional two-site
+operator space the drive generator's spectrum organizes into exact tiers
+$\{0^{(16)},-\tfrac12^{(40)},-1^{(25)}\}$; the dipole coefficient of
+$H(s)$ follows $a_1(s)=\tfrac16-\tfrac23e^{-s}$.
+\end{theorem}
+
+\begin{theorem}[Operator-blind extension rates]
+\label{th:extension}
+With single-site spherical operators pinned without free scalars by
+unitality ($T^{(0)}_0=\mathbb{1}$), the $\mathfrak{su}(2)$ bracket
+($T^{(1)}_m=S_m$), and the unit Clebsch--Gordan rank-$2$ square
+($T^{(2)}_m=[S^{(1)}\otimes S^{(1)}]^{(2)}_m$), the two-site scalars
+$T_k(i,j)=\sum_{m=-k}^k(-1)^m T^{(k)}_{i,m}T^{(k)}_{j,-m}$ extend across
+$K$ reconciled localities with \emph{zero cross-mixing} at exact rates:
+\begin{equation}
+\frac{1}{3^{K-1}}\operatorname{Tr}_{1..K-1}\!\big(
+T_k(0,1)\,T_k(1,2)\cdots T_k(K-1,K)\big)
+\;=\;(r_k)^{K-1}\,T_k(0,K),
+\qquad
+r\;=\;\big(1,\;\tfrac23,\;\tfrac13\big),
+\label{eq:tiers}
+\end{equation}
+for $T_0=\mathbb{1}$ (scalar), $T_1=-\bm{S}_i\!\cdot\!\bm{S}_j$ or
+$+\bm{S}_i\!\cdot\!\bm{S}_j$ on the dipole line ($r_1=\tfrac23$ under
+$\bm{S}_i\!\cdot\!\bm{S}_j$), and $T_2$ (quadrupole). At general spin
+$S$ the same canonical normalization yields
+\[
+r(S)\;=\;\Big(1,\;\tfrac{S(S+1)}{3},\;
+\tfrac{S(S+1)(2S-1)(2S+3)}{30}\Big),
+\]
+which is spatially contractive ($|r_k|<1$ for $k\ge1$) \emph{if and
+only if} $S\in\{\tfrac12,1\}$ and forms the three-tier arithmetic
+progression $(1,\tfrac23,\tfrac13)$ uniquely at $S=1$ (r10.2). At
+matched bond coupling both probe classes sit at the same $2/3$ dipole
+tier: the isotropic bond $\bm{S}_i\!\cdot\!\bm{S}_j$ \emph{and} the
+axial bond
+$h^{\mathrm{XY}}=\tfrac23\bm{S}_i\!\cdot\!\bm{S}_j-\sqrt{8/3}\,Q$ (the
+latter with its tensor-quadrupole fraction frozen at $1/\sqrt2$, zero
+leakage into any other tier).
+\end{theorem}
+
+\begin{theorem}[Past-reconciliation rate $\kappa_{\mathrm{past}}=\tfrac12$
+(NESS ladder law)]
+\label{th:kpast}
+On the needle geometry (Sec.~\ref{sec:nogo5}), under the two-link
+strobed protocol, each step pushed from
+the active boundary into the past halves the unreconciled kernel
+defect: $w_K(\mathrm{Past})=
+60.0\to80.1\to90.0\to94.8\to\kpastWKeight\%$ at $N=4\to8$, with
+measured halving ratios $0.4986\to\kpastRatioNsevenEight$.  This is
+an empirical law of the strobed NESS ladder; it is \emph{not} the
+same object as the $J{=}2$ spillover eigenvalue $\tfrac12$ of
+Thm.~\ref{th:spillover} (a per-event local constant): the aggregate
+per-rung halving involves the full $\{\tfrac{7}{36},\tfrac12\}$
+mixture and boundary feeding, and under Link 1 \emph{alone} the
+wake attenuation is not $\tfrac12$ per bond
+(Sec.~\ref{sec:scope}(iii)).  The numerical coincidence of the two
+is registered as such---a coincidence, not an identification.
+\end{theorem}
+
+\paragraph{Machine certificates (all recomputed from scratch).}
+R1: Eq.~(\ref{eq:landdep}) at $4.4\times10^{-16}$. R2:
+Eq.~(\ref{eq:alpha}) and $a_1(s)=\tfrac16-\tfrac23e^{-s}$ recomputed from
+$e^{s\mathcal{D}^\dagger}(\Po-\tfrac35\Pb)$ to $\le8.3\times10^{-16}$
+across the grid and cross-checked against the sealed SAT-1 table; the
+landing $H(s^*)=\Po=\tfrac35H_{\mathrm{land}}$ at $6.1\times10^{-16}$;
+the full $81$-dimensional spectrum $\{0^{(16)},-\tfrac12^{(40)},-1^{(25)}\}$
+recomputed directly (right-damped, no positive eigenvalue). R3: the
+dipole partial-trace identity
+$\operatorname{Tr}_1[(\bm{S}_0\!\cdot\!\bm{S}_1)
+(\bm{S}_1\!\cdot\!\bm{S}_2)]=2\,\bm{S}_0\!\cdot\!\bm{S}_2$ at
+$4.4\times10^{-16}$ (per-channel: the $2/3$ tier); the scalar tier
+exactly $1$; the canonical CG quadrupole tier recomputed directly on
+three sites at $r_2=1/3$ ($<10^{-15}$, matching the sealed trajectory); the
+pure-dipole chain attenuates at $0.666667$ per locality with zero
+leakage; the axial chain likewise at $0.666667$ with frozen quadrupole
+fraction (R4a--R4c). R5: the halving series above
+(Fig.~\ref{fig:kpast}). The $\mathrm{SU}(2)$ wall algebra
+$M_{12}(\mathbb{C})$ saturates at word depth 5 under the cov3 jumps
+alone (cumulative ranks \wallRankLadder{}; the 144-dimensional wall
+algebra is fully generated), and the full universality battery is
+\univChecks{}/\univChecks{} PASS.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.94\linewidth]{figures/fig4_rates.pdf}
+\caption{\textbf{Left:} the local saturation trajectory
+$\alpha(s)=1-\frac{8}{5}e^{-s}$ (line) against the sealed evaluation
+grid (points); the landing $s^*=\ln\frac85$ where the bare commutator
+becomes the landing operator. \textbf{Right:} the operator-blind
+extension tiers $r=(1,\frac23,\frac13)$.}
+\label{fig:rates}
+\end{figure}
+
+\paragraph{Reading: the split-level structure.}
+Theorems~\ref{th:saturation} and~\ref{th:extension} are statements
+about the \emph{rate structure of the scaffolding itself}: they hold
+for the cov3 drive independently of which transport Hamiltonian is
+inserted, because both probe bonds are exact eigen-elements of the
+extension map at the same tier. This is what ``Link 2 is a rate, not a
+value'' means mathematically. What the rates do \emph{not} determine
+is the finite-$N$ strobe observable---that is
+No-Go~\ref{nogo:rate1} and the split-level finding of
+Sec.~\ref{sec:nogo6}.

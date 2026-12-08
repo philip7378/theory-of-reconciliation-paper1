@@ -1,0 +1,93 @@
+\section{No-Go II: Isolated Links Fail; the Associative Sandwich Is Forced}
+\label{sec:nogo2}
+
+\begin{nogo}[Isolated links and Kraus-bundling freedom]\label{nogo:sandwich}
+Neither pure link can physicalize states one-way into the kernel. The
+Jordan link $J^\perp_X=P\circ X-PXP$ and the Lie link
+$\tfrac12\Delta_X=\tfrac12[P,X]$ both act \emph{symmetrically} between
+$\Ker$ and $\Ker^\perp$: each transition $\Ker\to\Ker^\perp$ is
+balanced by the reverse (each part is net-balanced alone,
+structurally, by Hermiticity; certificate r32-A). The Lie part
+carries the \emph{sign of the arrow}---flipping its sign exchanges
+the cov3 jump with its adjoint (reconciling with un-reconciling)---
+but the arrow itself is not any pure link: it is the commutator of
+the two parts, Eq.~(\ref{eq:arrow}). Ad-hoc jump sets (the two-jump
+and five-dyad constructions of the early arc) break the symmetry by
+hand, but introduce Kraus-bundling and multiplet phase-gauge
+dependencies---the same substrate supports inequivalent dissipators,
+an uncontrolled freedom.
+\end{nogo}
+
+\begin{theorem}[Associative sandwich / cov3 uniqueness]
+\label{th:sandwich}
+Within the associative scaffolding, the directed product
+$(\mathbb{1}-\Pb)\,X_q\,\Pb$ is the exact interference of the two
+links,
+\begin{equation}
+(\mathbb{1}-\Pb)\,X_q\,\Pb
+\;=\;\underbrace{\big(\Pb\circ X_q-\Pb X_q\Pb\big)}_{\text{Jordan}}
+\;-\;\underbrace{\tfrac12[\Pb,X_q]}_{\text{Lie}},
+\label{eq:sandwich}
+\end{equation}
+and with $X_q=(S_b-S_{b+1})_q$ the bond dipole, the normalized link
+\begin{equation}
+L^{\mathrm{cov3}}_{b,q}=\tfrac{1}{\sqrt2}\,(\mathbb{1}-\Pb)\,X_q\,\Pb
+\end{equation}
+is the unique $\mathrm{SU}(2)$-covariant, dipole-seeded ($k{=}1$)
+local Jordan link on the spin-1 stage---the Wigner--Eckart
+uniqueness of the rank-1 intertwiner $J{=}2\to J{=}1$, up to the
+scale pinned by Eq.~(\ref{eq:departure})---with exact departure
+and landing
+\begin{equation}
+\sum_q L^{\mathrm{cov3}\,\dagger}_{b,q}L^{\mathrm{cov3}}_{b,q}=\Pb,
+\qquad
+\sum_q L^{\mathrm{cov3}}_{b,q}L^{\mathrm{cov3}\,\dagger}_{b,q}
+=\tfrac{5}{3}\Po.
+\label{eq:departure}
+\end{equation}
+\end{theorem}
+
+\paragraph{Why the dipole seed is not an assumption.}
+The 1-body channel is not chosen; it is what the associative
+sandwich leaves of \emph{any} linear single-site generator. Write
+the general element $X=\alpha\bm{S}_b+\beta\bm{S}_{b+1}=
+\tfrac{\alpha+\beta}{2}(\bm{S}_b+\bm{S}_{b+1})
++\tfrac{\alpha-\beta}{2}(\bm{S}_b-\bm{S}_{b+1})$. The total bond
+spin $\bm{J}_b$ commutes with the bond Casimir projector $\Pb$, so
+its Peirce sandwich vanishes identically
+(certificate S1: $[\bm{J}_b,\Pb]=0$ to $1.1\times10^{-16}$; the
+reduction $(\mathbb{1}-\Pb)X\Pb=\tfrac{\alpha-\beta}{2}
+(\mathbb{1}-\Pb)(\bm{S}_b-\bm{S}_{b+1})\Pb$ holds for 200 random
+$(\alpha,\beta)$ to $2.6\times10^{-16}$). The sandwich itself
+selects the relative dipole; Wigner--Eckart then fixes the
+intertwiner up to scale. Higher-rank seeds ($k\ge2$) require
+two-site products, a different and non-minimal class.
+
+\paragraph{Machine certificates.}
+Equation~(\ref{eq:sandwich}) holds to $<10^{-13}$ for
+$q\in\{x,y,z\}$ (certificate T2a). The departure and landing
+identities~(\ref{eq:departure}) hold at $2.2\times10^{-16}$ and
+$7.4\times10^{-16}$ respectively (T2b): the departure is \emph{exactly}
+the constraint (all of $J{=}2$ content leaves), and the landing is
+\emph{purely triplet} $J{=}1$ with singlet weight exactly zero---the
+rank-1 selection rule $|\Delta J|\le1$ (forbidding $J{=}2\to J{=}0$) that eliminates the Kraus-bundling freedom
+of No-Go~\ref{nogo:sandwich}: no alternative bundling reproduces both
+sums. The reverse transitions vanish identically,
+$\Pb\,L_q\,(\mathbb{1}-\Pb)=0$ at $4.6\times10^{-18}$ (T2c): the link
+is one-way. Interference does what neither link can do alone: it cancels
+the reverse channel exactly while doubling the forward channel.
+
+\paragraph{Reading.}
+The landing and departure operators of Eq.~(\ref{eq:departure}) are the two faces of
+reconciliation: \emph{departure} is the constraint (what must be
+resolved), \emph{landing} is the reconciled multiplet (what the
+resolution produces). The factor $5/3$ and the pure-triplet structure
+are forced by the algebra, not chosen: they are the finite substrate's
+image of ``the constraint dissolves into its adjacent channel.'' The
+dissipator
+$\mathcal{D}_{\mathrm{cov3}}=\sum_{b,q}L^{\mathrm{cov3}}_{b,q}(\cdot)
+L^{\mathrm{cov3}\,\dagger}_{b,q}-\tfrac12\{L^\dagger L,\cdot\}$
+is Lindblad-complete~\cite{lindblad} and $\mathrm{SU}(2)$-covariant;
+from here on it is \emph{the} local link (Link 1), and the question
+becomes what pairs with it (Secs.~\ref{sec:nogo4},
+\ref{sec:rates}).

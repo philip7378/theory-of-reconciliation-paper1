@@ -1,0 +1,161 @@
+{
+ "_meta": {
+  "purpose": "Theorem 0 (Zero-Closure) certificates",
+  "date": "2026-11-13"
+ },
+ "Z1_monogamy": {
+  "min_eig": 0.49999999999999994,
+  "nulldim": 0
+ },
+ "Z2_closure": {
+  "0.5": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0
+   ],
+   "site_casimir": 0.75,
+   "closure_sector_present": false,
+   "n_violation_sectors": 1,
+   "violation_J2_values": [
+    2.0
+   ]
+  },
+  "1.0": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "site_casimir": 2.0,
+   "closure_sector_present": true,
+   "n_violation_sectors": 1,
+   "violation_J2_values": [
+    6.0
+   ]
+  },
+  "1.5": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0,
+    6.0,
+    12.0
+   ],
+   "site_casimir": 3.75,
+   "closure_sector_present": false,
+   "n_violation_sectors": 3,
+   "violation_J2_values": [
+    2.0,
+    6.0,
+    12.0
+   ]
+  },
+  "2.0": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0,
+    6.0,
+    12.0,
+    20.0
+   ],
+   "site_casimir": 6.0,
+   "closure_sector_present": true,
+   "n_violation_sectors": 3,
+   "violation_J2_values": [
+    2.0,
+    12.0,
+    20.0
+   ]
+  },
+  "2.5": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0,
+    6.0,
+    12.0,
+    20.0,
+    30.0
+   ],
+   "site_casimir": 8.75,
+   "closure_sector_present": false,
+   "n_violation_sectors": 5,
+   "violation_J2_values": [
+    2.0,
+    6.0,
+    12.0,
+    20.0,
+    30.0
+   ]
+  },
+  "3.0": {
+   "pair_J2_spectrum": [
+    0.0,
+    2.0,
+    6.0,
+    12.0,
+    20.0,
+    30.0,
+    42.0
+   ],
+   "site_casimir": 12.0,
+   "closure_sector_present": true,
+   "n_violation_sectors": 5,
+   "violation_J2_values": [
+    2.0,
+    6.0,
+    20.0,
+    30.0,
+    42.0
+   ]
+  }
+ },
+ "Z3_idempotent": {
+  "dev_from_spectral_P2": 4.440892098500626e-16,
+  "C_rank": 5,
+  "p_spectrum": [
+   0.0,
+   24.0
+  ]
+ },
+ "Z4_kerC": {
+  "dim": 4,
+  "J2_spectrum": [
+   0.0,
+   2.0
+  ]
+ },
+ "Z5_neutralization": {
+  "J01=1.0": {
+   "Jtot2_spectrum": [
+    0.0,
+    2.0,
+    6.0
+   ],
+   "contains_Jtot0": true
+  },
+  "J01=2.0": {
+   "Jtot2_spectrum": [
+    2.0,
+    6.0,
+    12.0
+   ],
+   "contains_Jtot0": false
+  }
+ },
+ "Z6_runaway": {
+  "N=3": {
+   "dimK": 4,
+   "Jtot_max_on_K (J value)": 1.4142135623730951,
+   "ferro_in_V02_kernel": 1.0
+  },
+  "N=4": {
+   "dimK": 4,
+   "Jtot_max_on_K (J value)": 1.4142135623730951,
+   "ferro_in_V02_kernel": 1.0
+  },
+  "N=5": {
+   "dimK": 4,
+   "Jtot_max_on_K (J value)": 1.4142135623730951,
+   "ferro_in_V02_kernel": 1.0
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "note": "dt=0.05 Simpson == dt=0.0125 Simpson == referee values; originally claimed column was trapezoid dt=0.05. The dt=0.00625 fine-grid pass was killed by sandbox recycle #3; convergence is established by the dt=0.0125 agreement (trapz already within 3e-5 of Simpson there) plus the referee's own dt=0.05/0.025 stability.",
+ "grids": {
+  "dt=0.05": {
+   "trap": [
+    0.228992,
+    0.650482,
+    1.218948,
+    1.254938,
+    0.992466
+   ],
+   "simpson": [
+    0.228992,
+    0.650532,
+    1.218833,
+    1.254765,
+    0.992308
+   ]
+  },
+  "dt=0.0125": {
+   "trap": [
+    0.228992,
+    0.650529,
+    1.21884,
+    1.254776,
+    0.992318
+   ],
+   "simpson": [
+    0.228992,
+    0.650532,
+    1.218833,
+    1.254765,
+    0.992308
+   ]
+  }
+ },
+ "referee": [
+  0.228992,
+  0.650532,
+  1.218833,
+  1.254765,
+  0.992308
+ ],
+ "original_claim_trapezoid": [
+  0.228992,
+  0.650482,
+  1.218948,
+  1.254938,
+  0.992466
+ ],
+ "I1_over_I2": {
+  "simpson": 0.53373,
+  "trapezoid": 0.53364,
+  "referee": 0.5337
+ },
+ "verdict": "referee correct; original I_b column quadrature-limited"
+}

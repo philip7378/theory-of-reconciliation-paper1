@@ -1,0 +1,91 @@
+{
+ "test": "r3.1 verification: preparation invariance + r2-engine defect adjudication",
+ "engine": "certified cov3 jumps (download/task7_results/cov3_jumps.npz), gamma=1, exact Delta-Sz=0 restricted dynamics, dim 73789",
+ "r2_jump_audit": {
+  "sum_LdL_minus_P2_max": 3.3306690738754696e-16,
+  "sum_LLd_minus_5on3_P1_max": 1.1102230246251565e-15,
+  "sum_LdL_minus_P2_certified": 8.881784197001252e-16,
+  "note": "r2 jumps: post-factor (I-P2) instead of P^(1); spurious J=3 channel; gamma default 0.25 (time rescale only, peak values gamma-invariant)"
+ },
+ "rho_site2_of_phi3": {
+  "matrix": [
+   [
+    0.3333333333333334,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.3333333333333334,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.3333333333333334
+   ]
+  ],
+  "is_I_over_3": true,
+  "max_dev": 1.1102230246251565e-16
+ },
+ "Tr2_of_P23_is_5on3_I3": {
+  "is": true,
+  "max_dev": 2.220446049250313e-16
+ },
+ "phase1": {
+  "product": {
+   "peaks_t": [
+    3.103039666069185,
+    1.487605570176243,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "peaks_M": [
+    0.03179060096943881,
+    0.110306852827946,
+    0.5555555555555557,
+    0.6666666666666667,
+    0.6666666666666667
+   ],
+   "I_simpson": [
+    0.22899212204324582,
+    0.6505317018868799,
+    1.218833195853769,
+    1.2547653831162486,
+    0.9923083176633476
+   ],
+   "I0_over_I1": 0.3520076291117707,
+   "I1_over_I2": 0.5337331671797756
+  },
+  "mixed": {
+   "peaks_t": [
+    3.1202357001590992,
+    1.4935775985929782,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "peaks_M": [
+    0.03193092440115636,
+    0.1104616361643739,
+    0.5555555555555556,
+    0.5555555555555556,
+    0.5555555555555557
+   ],
+   "I_simpson": [
+    0.23126093608485399,
+    0.6562264063235386,
+    1.2327959858040767,
+    1.2503120702116695,
+    0.9733256662610874
+   ],
+   "I0_over_I1": 0.35241028684059944,
+   "I1_over_I2": 0.5323073840928535
+  },
+  "rel_dev_bond1_peak": 0.0014032068947641208,
+  "rel_dev_bond0_peak": 0.004413991162118803,
+  "verdict_lt_1pct": true,
+  "interpretation": "wake peaks/ratios invariant <1% under right-half preparation; cut bond M_2(0)=5/9 in both (Tr_2 P23 = (5/3) I, edge of singlet = I/3)"
+ }
+}

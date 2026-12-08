@@ -1,0 +1,70 @@
+\section{No-Go VI: The Naive Rate-to-Strobe Bridge; the Split-Level Finding}
+\label{sec:nogo6}
+
+The rate frame suggests an obvious prediction: if Link 2 is the rate
+structure of Theorem~\ref{th:extension}, and both probe classes sit at
+the same $2/3$ extension tier, then the strobe trajectories of the two
+classes should \emph{track each other}---equal asymptotic slopes,
+converging values. That prediction---pre-registered as RATE-1 with a
+frozen adjudication rule (15\% slope criterion on the $N=6\to7$ step;
+$0.3$ percentage-point values test) before the measurement---was
+executed at $N=7$ on the $616{,}227$-dimensional restricted engine,
+with the instrument validated against the sealed axial anchor to
+$4.6\times10^{-13}$ before the run.
+
+\begin{nogo}[The naive bridge]\label{nogo:rate1}
+RATE-1 fails in both tests. The axial step
+$\mathrm{d}s_{\mathrm{XY}}=\rateDsXY$ percentage points against the
+scalar step $\mathrm{d}s_{\mathrm{XXX}}=\rateDsXXX$ gives relative
+slope-deviation ratio
+$|\mathrm{d}s_{\mathrm{XY}}-\mathrm{d}s_{\mathrm{XXX}}|/|\mathrm{d}s_{\mathrm{XY}}|
+=1-|\mathrm{d}s_{\mathrm{XXX}}/\mathrm{d}s_{\mathrm{XY}}|
+=\rateSlopeRatio\ge0.15$. The values test gives
+$|s_{\mathrm{XY}}(7)-\ladderSmeanNseven|=\rateValuesDev\ge0.3$.
+The strobe observable does not track the extension rate; it is not
+operator-independent.
+\end{nogo}
+
+\paragraph{The correct reading: two levels, irreducible to each other.}
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.44\linewidth}p{0.15\linewidth}p{0.35\linewidth}@{}}
+\toprule
+Claim & Status & Evidence\\
+\midrule
+Link 2 is a rate (the extension law has rate structure) &
+CONFIRMED & Thm.~\ref{th:extension}, \univChecks{}/\univChecks{} PASS\\
+The rate is operator-universal (algebraic content) & CONFIRMED &
+both bonds exact eigen-elements at $2/3$ ($6.3\times10^{-16}$)\\
+The strobe $\smean$ tracks the extension rate & REFUTED &
+No-Go~\ref{nogo:rate1} (deviation ratio $\rateSlopeRatio$)\\
+The strobe is operator-independent & REFUTED &
+values $\rateValuesDev$ pp apart at $N=7$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\emph{Level 1} is the extension law: algebraic, operator-blind,
+machine-verified. \emph{Level 2} is the strobe: a finite-$N$
+integration over operator-specific channel content at the
+reconciliation boundary. The refutation severs the naive bridge
+between them; it does not touch the frame's core (the first two rows).
+What the failure buys is precisely the level distinction the framework
+had been collapsing: the rate law does not predict strobe
+trajectories, and the strobe does not measure the rate law. The
+operator question---``which Hamiltonian \emph{is} Link 2?''---is
+thereby dissolved at Level 1 (it is a category error: the law is
+operator-blind) and remains open at Level 2, where a consistency
+discriminator is registered (does the scalar probe reproduce the
+sealed axial wall observables?) as the sole remaining empirical test
+of probe equivalence.
+
+\paragraph{What the measurement added.}
+The axial $N=7$ rung is certified data in its own right: static NESS
+$\bar M=\xyStaticMbar$ (bordered residual $9.7\times10^{-14}$), strobe
+$\xySmeanNseven\%$ (hard acceptance $9.8\times10^{-14}$), and the
+instrument validation chain (block-wise assembly equal to the
+full-Kronecker commutator at $2.2\times10^{-16}$ at $N=4,5,6$; anchor
+deviation $4.6\times10^{-13}$ at $N=6$). The retired convergence band
+$[9.0,9.4]\%$ is closed twice over: its construction used a
+misattributed datum, and the axial arm moves \emph{away} from that
+territory at $N=7$.

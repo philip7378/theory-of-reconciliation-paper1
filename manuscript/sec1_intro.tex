@@ -1,0 +1,211 @@
+\section{Introduction: Scaffolding, Not a Container}
+\label{sec:intro}
+
+Physical law does not take place inside a pre-existing spacetime
+container, and it does not evolve with respect to an external background
+clock. \emph{The Theory of Reconciliation}---organized into Part~I
+(\emph{Algebraic Reconciliation}, Papers~I--V, the closed $E4$/$E3$
+discrete-algebraic core descending from the frozen exploratory
+\emph{Relational Constraints Framework} corpus in the private read-only
+archive \texttt{Rcf-document @ 505d269}, available upon request) and
+Part~II (\emph{Continuum Reconciliation}, Papers~VI--VII, the $E0$
+coarse-grained continuum frontier; see \texttt{SERIES\_MAP\_V3.md})---takes structure and dynamics
+to emerge together from the progressive resolution of incompatible
+relational constraints inside an associative algebra $\alg$.
+
+\paragraph{Definition of reconciliation (irreversible directed ordering).}
+Throughout the series, \emph{reconciliation} is defined as
+\textbf{irreversible directed ordering, not alignment}: Lie (causal)
+link structure acting on Jordan (correlational) link structure via
+one-way transitions with vanishing reverse amplitudes
+($P_b^{(2)}\to P_b^{(1)}$) to establish directed relational order across
+joined links. In plain physical terms, reconciliation is the onset of
+temporal ordering---the relational beginning of operational time before
+any background clock or spatial container exists. The chain of
+derivations in this paper is staged on a concrete finite substrate: an
+open spin-1 chain of length $N$ whose constraint family
+$\{\Pb\}$~\cite{aklt} is itself derived, not chosen
+(Theorem~\ref{th:zero}), the smallest setting in which every structural
+claim can be, and has been, machine-verified.
+
+\paragraph{Two primitives, and what is derived from them.}
+The framework's conceptual inputs are two: the associative unital
+$*$-algebra with its local spin generators, and the Initial Zero
+Condition---the reference requirement of zero net relational defect
+(unpacked operationally alongside its four derived/selected dynamical
+objects in the Six-Row Primitive and Selection Ledger of
+Sec.~\ref{sec:ledger}). From these two inputs, Theorem~\ref{th:zero}
+derives the spin ($S=1$ is the unique minimal representation in which a
+bond can either satisfy the zero condition or close back into the
+single-site algebra), and the constraint ($P_b^{(2)}$ is the unique
+idempotent violation detector of zero-or-closure). From the constraint
+algebra, the elimination theorems of Secs.~\ref{sec:nogo1}--\ref{sec:nogo4}
+derive the shape of reconciliation (its generator structure, its unique
+completion, its interface spectrum). The scope statement of
+Sec.~\ref{sec:scope} is correspondingly precise: \emph{generic
+states lie outside the kernel (checkable), Link 1 forces them
+toward the kernel asymptotically (checkable, and confirmed by the
+needle tests with zero Hamiltonian---burden-driven, with an
+interface-driven wake, Sec.~\ref{sec:scope}(iii)),
+and what sustains a finite-chain steady state is the Hermitian part $H_T$, whose Level-1 derivation is the framework's explicit
+open problem}. No claim is made that the zero condition itself is
+forced; it is the second primitive, physically motivated and stated
+as such.
+
+\paragraph{What standard physics assumes and this paper derives.}
+Standard quantum physics starts with an associative algebra $(\alg,
+\cdot)$ but treats the product $AB$ as a monolithic operation,
+symmetrizing it in $\hat M=\sum_b P_b^{(2)}=\sum_b C_b^2$ or splitting it
+only into Hermitian and anti-Hermitian parts as bookkeeping. Erased by
+that treatment is the \emph{orthogonal} split
+\begin{equation}
+AB \;=\; \underbrace{\tfrac{1}{2}\{A,B\}}_{\text{Local (Jordan) link}}
+\;+\; \underbrace{\tfrac{1}{2}[A,B]}_{\text{Causal (Lie) link}},
+\qquad
+\operatorname{Tr}\!\big((A\circ B)^\dagger[A,B]\big)\equiv 0
+\quad (A^\dagger{=}A,\;B^\dagger{=}B),
+\label{eq:split}
+\end{equation}
+whose Hermitian and jump parts carry distinct physics: transport and reconciliation
+respectively (Sec.~\ref{sec:algebra}). Without separating them, a theory
+has no internal concept of mismatch or reconciliation, and must
+postulate external time, unitary evolution, and causal speed limits by
+hand. With them, the questions ``what shape must reconciliation
+take?'' and ``what fixes its rate structure?'' become theorems rather
+than inputs. \emph{Terminology (used throughout):} the \emph{Jordan
+part} and \emph{Lie part} refer only to the two halves of the
+split~(\ref{eq:split}) as it acts inside each directed product
+(Sec.~\ref{sec:algebra}); in the single-generator frame of
+Secs.~\ref{sec:rates}--\ref{sec:nogo5}, the dissipative jump sector is
+$\gamma\mathcal{D}_{\mathrm{cov3}}$ and the Hermitian transport probe is
+$H_T$ (a fixed-$N$ box surrogate for open expansion,
+Sec.~\ref{sec:nogo5}). The two levels are different objects and are
+never conflated.
+
+\paragraph{The elimination logic.}
+The paper's rhetorical core is a sequence of six No-Go theorems
+(Secs.~\ref{sec:nogo1}--\ref{sec:nogo4}, \ref{sec:nogo5},
+and~\ref{sec:nogo6}), each a documented dead end from the research arc,
+each eliminating a natural class of alternatives:
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Failed approach & Why it fails & Where \\
+\midrule
+single-layer constraint dynamics & constraint-kernel blindness & No-Go~\ref{nogo:blind} \\
+stacked multi-layer substrates & inherits the blindness & No-Go~\ref{nogo:blind} \\
+isolated pure links / ad-hoc jumps & symmetric action; gauge drift & No-Go~\ref{nogo:sandwich} \\
+static fracture at an interface & forced rank-12 wall + weld & No-Go~\ref{nogo:fracture} \\
+axial (U(1)) causal probes & quadrupole leak (strobed $9^\ell$; bi-cone scoped) & No-Go~\ref{nogo:mzoo} \\
+one-link throttled dynamics & monotonicity obstruction & No-Go~\ref{nogo:throttle} \\
+naive rate-to-strobe bridge & level conflation & No-Go~\ref{nogo:rate1} \\
+\bottomrule
+\end{tabular}
+\end{center}
+What survives is unique: a two-link substrate (Jordan link $\cov$; Lie
+link an $\mathrm{SU}(2)$-scalar transport) whose reconciliation carries
+an exact three-tier rate structure. The failed attempts are not
+embarrassments to be hidden; they are the elimination proof. That is the
+strategy of the great foundational derivations---and it is why the
+framework's bottlenecks are reported here as theorems.
+
+\paragraph{The split-level finding.}
+The final No-Go~(\ref{nogo:rate1}) is reflexive: the naive hope that
+the strobe observable $\smean$ directly tracks the extension rate is
+refuted by measurement (slopes differ by a factor $\approx 118$ between
+two probe Hamiltonians at $N=7$). The correct reading is a level
+distinction: \emph{Level 1}, the extension law, is operator-blind and
+machine-verified; \emph{Level 2}, the strobe, is a finite-$N$,
+operator-specific integration. The frame survives at the structural
+level; the bridge between levels is severed. Sec.~\ref{sec:claims}
+grades every claim accordingly, and the companion verification suite
+re-derives each certificate from scratch~\cite{rcf-paper1-repo}.
+
+\paragraph{Reading map.}
+Sec.~\ref{sec:algebra} fixes the algebra and the strength ladder.
+Sec.~\ref{sec:nogo1}--\ref{sec:nogo4} build the architecture by
+elimination. Sec.~\ref{sec:rates} states and verifies the Three-Rate
+Theorem---the centerpiece. Sec.~\ref{sec:nogo5} derives emergent time
+and the conservation audit. Sec.~\ref{sec:nogo6} closes the naive
+bridge. Sec.~\ref{sec:claims} is the honesty section: the claim table
+with evidence grades, reproduced from the sealed register.
+Sec.~\ref{sec:open} lists open problems. Appendices~\ref{app:register}
+and~\ref{app:method} cross-reference the machine register and the
+verification methodology.
+\subsection{The Primitive and Selection Ledger (r10.0)}
+\label{sec:ledger}
+
+This ledger fixes the vocabulary for the whole series: each primitive is stated with the machine test that certifies it, the structural role it is selected for, and the frozen witness numbers of the r10.0--r10.2 rounds. Papers II and III carry the same six rows so that the selection discipline is traceable across the series.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{The Primitive and Selection Ledger (r10.0, witnesses
+refreshed r10.1--r10.2). Every row is machine-sealed: the test column is
+the instrument, the selection column is what the primitive
+contributes to the structure, and the witness column carries the
+machine numbers (PR-ALG-1 and PR-RES-1, frozen; r10.1--r10.2 audit
+corrections applied).}
+\label{tab:ledger}
+\begin{tabular}{@{}p{2.3cm}p{3.6cm}p{3.9cm}p{4.1cm}@{}}
+\toprule
+\textbf{Primitive} & \textbf{Test (machine)} & \textbf{Selection} &
+\textbf{Witness} \\
+\midrule
+P1: Jordan product $A\circ B$ &
+closure of $\{h_b\}$: 55, and of the bond constraints: 46, both
+T-odd-sealed; $R_L(k)=0$ for word length $k\le 6$ &
+the correlational sector: symmetric blocks, T-even, no flow &
+55/46; $(A\circ B)\circ C - A\circ(B\circ C)
+= \tfrac14[B,[A,C]]$ \\
+P2: Lie bracket $\mathrm{i}[A,B]$ &
+closure of $\{h_b\}$: 91 with $36/36$ T-odd; $R_J(2)=CAB-BAC\ne 0$ &
+the causal sector: every block, T-odd included &
+containment index $(\infty,1)$: Lie derives Jordan at all word
+lengths, the converse fails at the first product \\
+P3: bond kernel $P^0+P^1$ (rank 4) &
+Pierce space $\mathfrak{su}(4)$, dim 15; $K_N$ dim 4;
+T-MISMATCH scan &
+the static reconciliation object; absorbing on $z\le 2$ cells &
+15; $\mathrm{Var}_{\psi_J}(H_{XXX})$ on $K_N \sim 2(N-1)/9$
+asymptotically --- two-sector finite-$N$ values machine-exact to
+$N=8$ ($N=4$: $52/49$ and $49/100$; the $N=3$ singlet is the
+registered dark boundary) \\
+P4: cov3 dissipator $\mathcal D$ &
+operator identity $\sum_b \mathcal D_b^\dagger(P_b^2) = -\hat M$;
+$\lambda_N$ ladder &
+rate-exact self-drain (rate 1) plus strictly positive cross-bond
+recoil &
+$\|\sum_b \mathcal D_b^\dagger(P_b^2)+\hat M\| \le 5.3\times
+10^{-14}$ ($N\le 6$; $\mathcal D_b^\dagger(P_b^{(2,1,0)})=(-P_b^{(2)},+P_b^{(2)},0)$ summed);
+burden-response gap $\lambda_N$: 0.387671 / 0.293330 / 0.254739 /
+0.228751 / 0.211919 ($N=3..7$, Eq.~(\ref{eq:ladder})) \\
+P5: drive $H$ (XXX chain) &
+the O-0 protocol: switch transport off from the $r=30$ NESS and
+track $\bar M(t)$ &
+selects freeze ($z\le 2$) versus active unraveling ($z=3$) &
+branch A on the chain (monotone decay to 0, kernel weight
+$>0.998$ at $t=20$); branch C on the trihedral — seed-dependent
+(the ground block rises at $+0.826971$, the driven NESS relaxes,
+both locking at $1.981432$) \\
+P6: burden $\hat M=\sum_b P_b^2$ &
+three-band resistance decomposition &
+a correlation property, not a state property &
+$0\%$ at $1/d$; $56.8$--$61.0\%$ on the chain NESS
+($r=0.1..100$, $N=4$; exact at $r=1$: $\bar M = 0.250588$,
+$\mathcal R = 57.25\%$); $249.17\%$ on the frustrated trihedral
+ground block \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Forward architectural scope (Papers~II--V).}
+The on-kernel $\beta$-invariance proved in Route~1 (exact to
+$4\times10^{-17}$ on $\Ker_N$, grade~$E4$) contrasts with off-kernel
+Level-2 probe sensitivity measured in Paper~V ($+106.2\%$ 2D-frame
+anisotropy $\beta$-spread on \texttt{house\_N5} and \texttt{chain\_P5}
+\texttt{SITE-MODE} shift $2\to 3$, grade~$E3$). Similarly, open graph
+growth and expansion remain isolated under the finite-box protocol
+boundary O-0(b) and Paper~V's $E0$-fenced \texttt{O-EXP}/\texttt{O-CAP}
+boundary handed off to Part~II (\emph{Continuum Reconciliation}).

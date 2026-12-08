@@ -1,0 +1,292 @@
+\section{Register Cross-Reference}
+\label{app:register}
+
+Every load-bearing claim in this paper is a sealed register entry in
+the machine corpus~\cite{rcf-corpus}. The mapping (paper object
+$\to$ register entry):
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.36\linewidth}p{0.58\linewidth}@{}}
+\toprule
+Paper object & Register entry\\
+\midrule
+No-Go~\ref{nogo:blind} (kernel blindness) & CORPUS-37; T23.2b ($4\times10^{-17}$); T24.6\\
+Theorem~\ref{th:sandwich} (cov3 uniqueness) & Task-7 certificates; G4; R-LANDING\\
+Kraus-bundling elimination & CORPUS-10 (as evidence)\\
+No-Go~\ref{nogo:fracture} (interface) & LAW-T10-RANK; LAW-T10-TRACE\\
+Theorem~\ref{th:interface} (interface law) & CORPUS-35 (36 pairs; out-of-sample $\ell\le12$); CORPUS-19\\
+No-Go~\ref{nogo:mzoo} (axial M-zoo) & CORPUS-38; CORPUS-39; CORPUS-40 (r4.6--r4.8 bi-cone scope)\\
+Theorem~\ref{th:mirror} (wall mirror) & CORPUS-40 ($r_M\equiv1$; $4\oplus8$; r4.11b $\ell$-independent)\\
+Theorem~\ref{th:landdep} & LAW-T25-CAUSAL-RATES (10/10 battery)\\
+Theorem~\ref{th:saturation} & LAW-T25-CAUSAL-RATES SAT-1/SAT-2 (r10.2 81-dim spectrum)\\
+Theorem~\ref{th:extension} & LAW-T25-CAUSAL-RATES; universality battery (\univChecks/\univChecks)\\
+Theorem~\ref{th:kpast} & $\kappa_{\mathrm{past}}$ series $N=4\ldots8$ (sealed)\\
+No-Go~\ref{nogo:throttle} & T24.1 (impossibility $+$ refill)\\
+Theorem~\ref{th:localization} & LAW-T25-PRESENT-LOCALIZATION ($10^{-17}$; bordered $\le2.65\times10^{-13}$)\\
+Ladder (Sec.~\ref{sec:nogo5}) & T25.1 sealed ladder; uniform re-verification (d32d183)\\
+Conservation audit & T25.2 readings 1--3 (sealed)\\
+No-Go~\ref{nogo:rate1} (RATE-1) & RATE-1 frozen rule (13ef0a2) $+$ measurement (ef05ca1)\\
+Retired band $[9.0,9.4]$ & BAND-INVALIDATED (attribution-corrected)\\
+Split-level finding & SS10/SS11 adjudications\\
+$N$-bar $=2N/3$ & ladder certificates (SU(2) isotropy)\\
+Needle tests (Sec.~\ref{sec:scope}(iii)) & R3 seal + AMENDMENT r3.1 (artifacts \texttt{5c554ec}); E1--E4 certificates\\
+On-kernel identity Eq.~(\ref{eq:hxxx}) & R3 H\_XXX certificates; on-K closed form (r31\_onk\_formula)\\
+Dual T-MISMATCH $\mu_{\min}(N)$ Eq.~(\ref{eq:mumin}) & AMENDMENT r3.3 (un-struck; N=8 extension)\\
+T-MISMATCH (no common stationary state) & AMENDMENT r3.2 (pre-registered, certified)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Revision r3.1 (2026-11-14): the needle discrepancy
+adjudicated.}
+The r2 needle engine's circulated $\tfrac12$-table and weak-wake
+numbers are superseded: its superoperator assembled the jump term as
+$L\otimes L^\dagger$ where the row-major vectorization requires
+$L\otimes\bar L$ (deviation $0.509$ from the true Lindbladian at
+$N=3$; the one-line fix matches to $1.8\times10^{-16}$; with only
+that line changed the r2 engine reproduces the certified wake to
+four digits). Preparation sensitivity and the gamma convention were
+tested and exonerated (right-half replacement moves the wake by
+$<1\%$; identities
+$\rho_{\mathrm{edge}}=\mathbb{1}/3$,
+$\operatorname{Tr}_2P^{(2)}=\tfrac53\mathbb{1}$ exact). The r2
+point-defect ordering result is retained as E3-pending-rerun (the
+ordering is robust to the defect; the values are not). Register:
+AMENDMENT r3.1, both repositories.
+
+\paragraph{Revision r3.2 (2026-11-14, commits
+\texttt{76db69c}/\texttt{69ad3ae}): Eq.~(\ref{eq:arrow}) split,
+T-MISMATCH, open expansion, chain class, $\lambda_N$ ladder.}
+The Jordan/Lie terminology split (Sec.~\ref{sec:algebra}), the
+T-MISMATCH pre-registration and certificate, the open-expansion
+replication, the single-mismatch chain class with locality
+$N{=}5,6,7$, the $16{=}4^2$ stationary set with gap $0.2245$, and
+the relaxation ladder Eq.~(\ref{eq:ladder}) with the honestly
+registered $N{=}7$ band miss. Register: AMENDMENT r3.2, both
+repositories. (Recorded here retroactively---r3.2 amended the
+manuscript sections and the claim register but not this appendix.)
+
+\paragraph{Revision r3.3 (2026-11-14): the $\mu_{\min}$ dual
+certificate restored.}
+An auxiliary certificate quoted by the author's earlier
+session---minimum $\hat M$-overlap $0.068$, $0.033$, $0.147$,
+$0.109$ at $N{=}4..7$---was struck in r3.2 as ``not reproducible.''
+Independent re-run showed the strike was itself a testing error: the
+executor had evaluated $\langle\psi|\hat M|\psi\rangle$ on
+kernel-compression eigenvectors, where it vanishes identically
+($\Ker$ is $\hat M$'s kernel). The intended quantity is the dual
+T-MISMATCH certificate, Eq.~(\ref{eq:mumin}): the minimum burden over
+all $H_{\mathrm{XXX}}$ eigenstates, which the re-run reproduces
+exactly and extends to $N{=}8$: $(0.0677,\,0.0326,\,0.1467,\,
+0.1090,\,0.2199)$. Every eigenstate of the Hermitian probe carries
+positive burden, so the Hermitian and jump stationary sets are separated
+in both directions: the auxiliary numbers \emph{strengthen}
+T-MISMATCH. The strike is reversed; the numbers are restored.
+Register: AMENDMENT r3.3, both repositories.
+
+\paragraph{Revision r3.4 (2026-11-14): parity law $N{=}3..10$,
+full-spectrum $N{=}10$, closed form, and the r3.3 framing
+corrected.}
+Four moves, all after pre-registration (N9 file committed before
+the runs). (1) $\mu_{\min}(9)=0.188669$,
+$\mu_{\min}(10)=0.287962$: the $N{=}9/10$ numbers agree with the
+parallel session to six decimals, registered as \emph{REPLICATION}
+(the values were known before our bands were written; the
+$N{\le}8$-derived bands are a partial firewall only); $N{=}10$ was
+upgraded from the lowest-40 window to a full-spectrum certificate by
+$\mathbb{Z}_2\times\mathbb{Z}_2$ reflection/flip block
+diagonalization (blocks $2312/2190/2286/2165$, sum $8{,}953$). The
+sequence is an even--odd bifurcation with strictly monotone
+branches; the minimizer is the first excited multiplet at every
+$N{=}4..10$, with $J{=}1$ at even $N$ and $J{=}0$ at odd $N$
+(ground state the converse)---sublattice-parity mechanism
+registered as hypothesis. (2) The r3.3 sentence that the dual
+numbers ``separate the stationary sets in both directions /
+strengthen the theorem'' is \emph{retracted}: with $\hat M\succeq0$,
+$\ker\hat M=\Ker_N$, positivity of $\mu_{\min}$ is the same
+proposition as T-MISMATCH. Its genuine value is basis-independence
+and the quantitative margin. (3) The off-kernel leak has a
+closed form, Eq.~(\ref{eq:closedleak}), exact in rational
+arithmetic $N{=}2..9$, implying $\sigma_{\min}\sim\tfrac13\sqrt{2
+(N-1)}$ and T-MISMATCH for every finite $N{\ge}4$; the
+transfer-matrix derivation is pending and a Schur-sector
+diagonality step in circulation is false (registered). (4) The
+struck ``$0.8221$/$1.1408$'' pair is \emph{closed}: they were
+hardcoded \texttt{expected}-literals in
+\texttt{r33\_verify.py} (line 180) whose measured values
+($1.0688$, $1.2344$) failed the check---placeholder expectations,
+not measurements and not any operator norm. STRUCK (D1), not
+OPEN. The $N{=}3$ singlet is one-dimensional (multiplicity fact),
+retiring the r3.2 note. Register: AMENDMENT r3.4, both repositories.
+
+\paragraph{Revision r3.5 (2026-11-15): the r3.4 Schur strike
+reversed; the closed form proved (E4).}
+The r3.4 note that the Schur orthogonality step was ``false in the
+sector'' was itself a testing error, the second of its family: the
+$2\times2$ leak Gram matrix was evaluated in the un-rotated basis
+returned by \texttt{eigh} on the \emph{degenerate}
+$\ker\hat M\cap S^z{=}0$, where the two columns are arbitrary
+$J$-mixtures; the observed off-diagonals are exactly
+$\tfrac12(\ell_0^2-\ell_1^2)$, the signature of a $45^\circ$
+rotation off the $J$-adapted basis. In the $J$-adapted basis the
+Gram is diagonal to $\le6\times10^{-14}$ at every $N{=}4..9$, the
+adapted columns are exact $J^2$ eigenstates, and
+$\|[P_\Ker,J_{\mathrm{tot}}^2]\|=0$,
+$\|[P_\Ker,J_\pm]\|=0$ on the full space (r3.6; the in-sector
+$J_z$ commutator test of r3.5 was vacuous---$J_z$ is the zero
+matrix on $S^z{=}0$---and is withdrawn). \emph{Pattern rule
+adopted (Strike Protocol Rule S1)}: no strike of an
+eigenstructure claim is admissible until it has been tested in the
+symmetry-adapted basis and the projector commutators verified;
+arbitrary degenerate-solver bases do not constitute counterexample
+evidence. The rule covers both prior family members (r3.2
+$\mu_{\min}$, r3.4 Schur). With the frame corrected, the closed
+forms of Eq.~(\ref{eq:closedleak}) are \emph{proved} by two
+machine-verified routes: the variance identity
+$\ell_J(N)^2=\operatorname{Var}_{\psi_J}(H_{\mathrm{XXX}})$ (the
+leak is the energy variance of the AKLT edge multiplet; this is
+also why the $N{=}3$ singlet is dark), and the AKLT transfer-matrix
+reduction, reproducing both formulas end-to-end in exact rational
+arithmetic (\texttt{proofs/leak\_closed\_form.tex}). The C4 residual
+is closed: the \texttt{r33\_verify.py:180} dictionary's $N{=}3..6$
+entries are exactly the true $\sigma_{\min}$ values
+$(0,\tfrac7{10},\tfrac35,\tfrac{8258}{8281})$; the pair
+$0.8221$/$1.1408$ are two corrupted tail entries in an otherwise
+correct $\sigma_{\min}$ table---failure mode re-classified D2
+(silent mutation across rounds) in addition to D1; the literals
+remain STRUCK. Register: AMENDMENT r3.5, both repositories.
+
+\paragraph{Revision r3.6 (2026-11-15): universality; exceptions;
+F1--F4 retired; seed-Casimir; O-0 scoped.}
+(1) \emph{Universality}: the quantifier gap in ``positivity
+$N{=}4..300$ + asymptotic'' is closed by exact induction---$|R_J|
+\le\tfrac{128N^2}{9\,3^{N-2}}$, $h(N)=(N-1)3^{N-2}/N^2$
+increasing, $h(8)>64$---with $N{=}4..7$ enumerated: \emph{T-MISMATCH
+holds for every finite $N\ge4$, proved}; the exceptions $N{=}2$
+(trivial) and $N{=}3$ (singlet dark; $\ell_1^2(3)=20/49$) are
+registered explicitly. Consequently the $\mu_{\min}(11/12)$
+pre-registration is demoted from blocking verification to optional
+extrapolation check (the closed form computes $\sigma_{\min}$
+exactly), and $\sigma_{\min}(6)=\sqrt{8258}/91$ (surd; the earlier
+$8258/8281$ was the squared value). (2) \emph{Seed-Casimir (O-0,
+critic route, E4-certified)}: $H_{\mathrm{XXX}}=2(N-1)\mathbb{1}
+-\tfrac12\sum_bX_b\!\cdot\!X_b$ with the cov3 dipole seed itself;
+the Hermitian link-quadratics are two-dimensional
+($\sum\{J,\Lambda\}=0$, $\sum\Lambda^2=-\sum J^2$), and
+$[H_{\mathrm{XXX}},P_\Ker]=\tfrac35[\sum_b[J,\Lambda]_b,P_\Ker]$
+with $\|[\sum[J,\Lambda]_b,P_\Ker]\|_F=\sqrt{12403/882}
+=3.749981$ at $N{=}4$ exactly as
+predicted (r3.7 audit note: the exact value is the surd
+$\sqrt{12403/882}=3.749981$; the ``$3.75$'' of the prediction was
+the rounded convenience): the kernel-breaking content of the transport \emph{is}
+the Lie--Jordan commutator. $T_{P^{(2)}}=0$ was quoted there as
+making ``every bulk covariance vanish identically''
+($\operatorname{Var}=\tfrac29(N-1)$ $+$ boundary, coefficient
+exact)---\emph{corrected in r3.7}: the $\tfrac29$ slope is exact
+as the aggregate closed-form identity, while individual
+non-adjacent bond covariances do not vanish ($N{=}4$ singlet:
+$\operatorname{cov}(P^{(1)}_0,P^{(1)}_2)=0.2449$), and
+$T_{P^{(1)}}=\tfrac23T$ is a virtual-channel identity with VBS
+boundaries (the $N{=}3$ antisymmetric singlet refutes any
+unqualified finite-$N$ reading). O-0 is thereby \emph{reduced}: on-$K$
+action unique up to time scale; the remaining question (why the
+unprojected seed Casimir rather than a projected link-quadratic) is
+a selection principle, graded E2, open---pre-registered as Route 1
+(arrow-commutator uniqueness test). (3) \emph{F1--F4 retired}: F1
+(closed by the proved off-$K$ variance), F2 (closed: $N{=}3$ dark
+question closed by the all-$N$ theorem; the two concrete
+$\lambda(N\to\infty)$ / $\kappa_{\mathrm{past}}$ targets stand in
+\S\ref{sec:open}), F3 (wording-only: the arrow is \emph{carried by}
+the commutator identity $-\sum[J,\Lambda]=P^{(2)}-\tfrac53P^{(1)}$,
+a genuine algebraic theorem, not identified with it---the arrow is
+algebraically carried by the commutator; whether it is
+explanatorily identified with it is a Level-2 question), F4 (closed by
+the $\tau_{\mathrm{step}}$ scan: monotone wavefront for
+$\tau\le2$, ratios $0.5714/0.5241/0.4795/0.5337$ at $N{=}5$;
+$\tau{=}1$ falls outside the previously quoted band and is
+recorded as measured---the quoted band $[0.475,0.534]$ derived
+from a single $\tau{=}8$ run, so the band is
+$\tau$-dependent: a protocol table, not an intrinsic constant;
+any $\tau$-independent half-law or front claim is REF). Register:
+AMENDMENT r3.6, both repositories.
+
+\paragraph{Revision r3.7 (2026-11-15): audit session; Route 1 run;
+two-link completeness; wording corrections.}
+(1) \emph{Surd adoption}: the critic's exact value
+$\|[\sum[J,\Lambda]_b,P_\Ker]\|_F=\sqrt{12403/882}=3.749981$ at
+$N{=}4$ ($\|H\text{-commutator}\|^2_F=2(\ell_0^2+3\ell_1^2)
+=\tfrac{12403}{2450}$; $N{=}5$: $\tfrac{655578}{93025}$,
+$(5/3)\sqrt{\cdot}=4.424468$) replaces the rounded $3.75$; the
+kernel multiplicity $1{+}3$ was re-verified with the correct total
+$J^2$ (an r3.6 executor check had used $J_+J_-+J_-J_+$, which
+omits $J_z^2$---wrong operator, right conclusion; logged as
+executor bug \#4). (2) \emph{Covariance wording retracted}: see
+the r3.6 paragraph above; the corrected statement is the aggregate
+slope identity plus the registered counterexamples. (3)
+\emph{Two-link completeness (E4, new)}: $X_{b,q}$ is purely
+off-diagonal in the bond Peirce decomposition, and
+$2\sum_q(\Lambda^{(2,1)\dagger}\Lambda^{(2,1)}
++\Lambda^{(1,0)\dagger}\Lambda^{(1,0)})
+=P^{(2)}_b+3P^{(1)}_b+4P^{(0)}_b
+\equiv\tfrac12X_b\!\cdot\!X_b$ (all $\le5\times10^{-15}$): the
+seed Casimir is identically the sum of the two boundary-link
+quadratics, so the O-0 residual collapses onto the $V_0$ block.
+(4) \emph{Route 1 run (pre-registered decisive test)}: family
+$\alpha\sum P^{(1)}+\beta\hat M+\gamma\mathbb{1}$; seat
+$(1,3,-2(N{-}1))$; $\operatorname{spec}(\sum P^{(1)}|\Ker)
+=\{\lambda_0{\times}1,\lambda_1{\times}3\}$ pins $\alpha,\gamma$;
+$\beta$ kernel-blind. \emph{Verdict: red with quantified
+residual}---uniqueness fails by exactly the one-dimensional
+kernel-blind direction $\beta\hat M$ (the $V_0$-block selection),
+fixable to $\beta=3$ only by the seed-Casimir (Level-2) input;
+O-0 = reduced to a single parameter, not dissolved; the full-space
+identity $H_{\mathrm{XXX}}=\sum_bP^{(1)}_b+3\hat M
+-2(N-1)\mathbb{1}$ upgrades Eq.~(\ref{eq:hxxx}) from on-$\Ker$ to exact.
+(5) \emph{Strike Protocol S1, Corollary 1}: any sector-restricted
+test must first establish non-vacuity in that sector (the
+in-sector $J_z{=}0$ lesson: a zero matrix there made the r3.5 test
+vacuous). (6) \emph{N=3 pair wording}: at $N{=}3$ the pair is
+$(\ell_0^2,\ell_1^2)=(0,\tfrac{20}{49})$---the singlet is dark,
+$20/49$ is the triplet leak. Register: AMENDMENT r3.7, both
+repositories.
+
+\paragraph{Revisions r3.8--r10.2.1 (2026-11-16--2026-12-05): gap
+definition, bi-cone $9^\ell$ scoping, Six-Row Ledger, and unified
+five-paper hygiene.}
+\textbf{r3.8/r4.9:} $\lambda_N$ defined as the bond-burden response
+gap (distinct from the $40$-fold $N{=}4$ Liouvillian gap $0.224478$).
+\textbf{r4.6--r4.8:} direct bi-cone symmetric-cut check refuted
+exponential $9^\ell$ axial occupation growth (occupation drops
+$0.04618\to0.03722$; pump $0.9603\to0.3141$), scoping No-Go~\ref{nogo:mzoo}.
+\textbf{r4.10--r4.11b:} continuous-NESS vs.\ strobed $\bar M$
+distinguished; single-generator frame fixed; wall parity proved
+$\ell$-independent. \textbf{r10.0--r10.2.1:} Six-Row Primitive and
+Selection Ledger (Table~\ref{tab:ledger}); r10.1 reversals ($R\in56.8$--$61.0\%$,
+$2(N-1)/9$ restored); Eq.~(\ref{eq:split}) Hermiticity scope;
+81-dimensional $\{0^{16},-\tfrac12^{40},-1^{25}\}$ spectrum and
+general-$S$ $r(S)$; Hurvich--Tsai $\mathrm{AIC}_c$ ladder fits
+($a+b/N^2 \to 0.1750$); and 2026-12-05 series unification under
+\emph{The Theory of Reconciliation} (\texttt{SERIES\_MAP\_V3.md}).
+
+\paragraph{The retired band, precisely.}
+The pre-registered convergence band $[9.0,9.4]\%$ was constructed by
+extrapolating what its author believed to be the axial trajectory
+$12.415\to10.836\to9.876$, but the $9.876\%$ datum was the
+\emph{scalar} arm's $N=7$ value, misattributed. The band's
+interpretive content (convergence of the two symmetry classes) is
+withdrawn on two independent grounds: the misattribution, and the
+axial arm's measured $N=7$ value moving away from that territory
+(No-Go~\ref{nogo:rate1}). The citation rule stands: the band may not
+be cited without this correction.
+
+\paragraph{Provenance of the adjudications.}
+The register's internal adjudication history (protocol
+under-determinations, solver-artifact readings, attribution
+corrections) is provenance, not narrative: each item cited in this
+paper carries the final adjudicated status, and the sealed history
+lives in the private archival provenance repository
+\texttt{philip7378/artifacts-} on \texttt{main}
+(\texttt{t25\_seal/} and \texttt{t25\_*\_results/}, merged additively
+from branch \texttt{t25-phase4} @ \texttt{ef05ca1} / tag
+\texttt{t25-seal} at \texttt{3dfeb09}; available upon request).

@@ -1,0 +1,75 @@
+\section{Verification Methodology}
+\label{app:method}
+
+\paragraph{Evidence grades.}
+Every claim in this paper carries a grade. \textbf{E4}: the claim is
+an exact algebraic identity or a finite enumeration, machine-verified
+with a stated residual---in the strongest cases in \emph{integer}
+arithmetic (the kernel equations $M_6W_0=M_6W_1=0$ hold with residual
+exactly $0$ in int64). \textbf{E3}: the claim is a measured value with
+a sealed solver acceptance (hard bordered residual $<10^{-12}$,
+anchor-validated instruments, uniform protocols). \textbf{E2}:
+conditional (the condition is named in the same sentence).
+\textbf{E0}: hypothesis, explicitly labeled. \textbf{REF}: refuted,
+and \emph{retained as evidence}---the No-Go theorems of this paper are
+the register's failures, promoted.
+
+\paragraph{The frozen-rule protocol.}
+Measurements are adjudicated under rules frozen \emph{before} the
+measurement: the RATE-1 rule (15\% slope criterion; $0.3$ pp values
+test; three-branch outcome space) was committed before the $N=7$
+axial run, and the instrument was validated against the sealed anchor
+($4.6\times10^{-13}$) before the measurement was allowed to start.
+No threshold in this paper was chosen after seeing the data it
+judges.
+
+\paragraph{The anchor chain.}
+Every solver-based value descends from a validated instrument: the
+restricted-engine strobe reproduces the sealed axial anchor at
+$N=6$; the Schur engine reproduces the restricted engine at $N=4$
+($3.4\times10^{-15}$ certificate); the block-wise assembler equals
+the full-Kronecker construction at $2.2\times10^{-16}$ on three
+rungs. The ladder values were additionally re-solved under one
+uniform protocol with worst deviation $\uniformWorstDev$ across
+$N=6,7,8$.
+
+\paragraph{Reproducibility.}
+The paper's standalone verification suite~\cite{rcf-paper1-repo} comprises
+five executable scripts totaling 85 machine checks:
+\texttt{proofs/\allowbreak verify\_\allowbreak theorem0.py} (6 Zero-Closure
+certificates),
+\texttt{proofs/\allowbreak verify\_\allowbreak theorems\_\allowbreak 1\_\allowbreak to\_\allowbreak 3.py} (11 certificates),
+\texttt{proofs/\allowbreak verify\_\allowbreak theorem\_\allowbreak 4\_\allowbreak rates.py} (12 certificates),
+\texttt{proofs/\allowbreak verify\_\allowbreak theorem\_\allowbreak 5\_\allowbreak dynamics.py} (6 certificates,
+with a non-vacuous S1 wall-sector check for V2), and
+\texttt{proofs/\allowbreak verify\_\allowbreak mu\_\allowbreak min\_\allowbreak dual.py} (50 checks:
+48 PASS and 2 historically \texttt{STRUCK} tail literals). They re-derive
+every E4 claim from first definitions (spin-1 matrices, the AKLT
+constraint, exact rational/integer arithmetic where possible) and
+cross-check every E3 number against
+\texttt{data/\allowbreak certified\_\allowbreak tables\_\allowbreak paper1.json},
+shipped self-contained in the public Paper~I repository~\cite{rcf-paper1-repo}
+(originally extracted from the private archival provenance repository
+\texttt{philip7378/artifacts-} on \texttt{main} by
+\texttt{proofs/\allowbreak extract\_\allowbreak certified.py}; available
+upon request). Every script exits nonzero on any failure. (The
+historical script
+\texttt{verify\_\allowbreak needle\_\allowbreak front.py} is retained
+strictly as a forensic exhibit of the r2 conjugation defect at
+$\gamma=0.25$; certified r3 needle trajectory tables are bundled in
+\texttt{data/} alongside the private archival copy in
+\texttt{artifacts-/r3\_needle/results/}.) Primary ladder, universality,
+RATE-1, and Section-5 audit numbers are auto-generated into
+\texttt{numbers.tex}; supplemental r3.1--r10.2.1 algebraic witnesses and
+residuals in prose are cross-checked against the verification suite and
+sealed registers.
+
+\paragraph{Why failures are reported as theorems.}
+The research arc that produced this framework repeatedly hit walls:
+substrates that froze, links that leaked, interfaces that fractured,
+probes that diverged, bridges that collapsed. The discipline that
+emerged---register the failure with its mechanism, do not retrofit,
+promote the mechanism to an elimination---is what turns the arc's
+history into this paper's proof structure. Each No-Go theorem is a
+sealed failure with its residual attached; that is why the surviving
+architecture is forced rather than preferred.

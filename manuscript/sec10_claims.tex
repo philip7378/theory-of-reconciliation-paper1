@@ -1,0 +1,136 @@
+\section{What the Framework Claims and Does Not Claim}
+\label{sec:claims}
+
+This section is the paper's honesty section. It reproduces the sealed
+claim register (written \emph{before} the prose; every claim in
+Secs.~\ref{sec:intro}--\ref{sec:nogo6} must appear here at the same or
+lower grade). Evidence grades: \textbf{E4} machine-verified exact;
+\textbf{E3} measured with sealed acceptance; \textbf{E2} conditional;
+\textbf{E0} hypothesis; \textbf{REF} refuted-and-reported-as-evidence.
+
+\paragraph{The claim table.}
+
+\begin{longtable}{@{}p{0.52\linewidth}p{0.10\linewidth}p{0.30\linewidth}@{}}
+\toprule
+Claim & Grade & Where / condition\\
+\midrule
+\endhead
+two-link orthogonal split of the associative product & E4 &
+Sec.~\ref{sec:algebra}; $|\mathrm{Tr}|=0$ exact\\
+Lie $=$ exact derivation of Jordan; converse obstruction
+$CAB-BAC$ & E4 & Sec.~\ref{sec:algebra}; $5.6\times10^{-17}$\\
+kernel existence criterion; 4-step strength ladder & E4 &
+Sec.~\ref{sec:algebra}\\
+constraint algebra is kernel-blind ($V_0$ dead) & E4 &
+No-Go~\ref{nogo:blind}; int64-exact\\
+associative sandwich $=$ unique one-way interference & E4 &
+Thm.~\ref{th:sandwich}\\
+cov3 departure $=\Pb$, landing $=\tfrac53\Po$ exactly & E4 &
+Thm.~\ref{th:sandwich}; $2.2/7.4\times10^{-16}$\\
+interface rank 12 $+$ weld 4; trace $80/9$ universal & E4 &
+No-Go~\ref{nogo:fracture}; 36/36 pairs\\
+interface pinch $3^{-\ell}$ to $\tfrac{20}{27}P_{W_{12}}$ & E4/E3 &
+Thm.~\ref{th:interface}; $3^{-\ell}$ algebra E4, fitted tail rate $1.093$ E3\\
+axial quadrupole leak $\Gamma_{J=2}=0.314115$; strobed $9^\ell$ wall
+branch (r4.6--r4.8: bi-cone symmetric-cut $9^\ell$ growth REFUTED;
+E4 content is $\Gamma_{J=2}\equiv 0$ for scalar transport)
+& E3/E4 & No-Go~\ref{nogo:mzoo}\\
+$\mathrm{SU}(2)$-scalar $r_M\equiv1$; $4_{\mathrm{bright}}\oplus
+8_{\mathrm{dark}}$ mirror ($\ell$-independent, r4.11b) & E4 & Thm.~\ref{th:mirror}\\
+landing--departure bond identity & E4 & Thm.~\ref{th:landdep}\\
+$\Gamma_{\mathrm{sat}}=1$; $\alpha(s)=1-\tfrac85e^{-s}$;
+$a_1(s)=\tfrac16-\tfrac23e^{-s}$; 81-dim $\{0^{16},-\tfrac12^{40},-1^{25}\}$ & E4 &
+Thm.~\ref{th:saturation}\\
+extension tiers $r=(1,\tfrac23,\tfrac13)$, general-$S$ $r(S)$ (r10.2), zero cross-mixing,
+operator-blind & E4 & Thm.~\ref{th:extension};
+\univChecks{}/\univChecks{}\\
+$\kappa_{\mathrm{past}}=\tfrac12$ & E3 &
+Thm.~\ref{th:kpast}; $N=4\ldots8$ sealed\\
+throttling impossibility (one-link) & E4 & No-Go~\ref{nogo:throttle}\\
+NESS refill mechanism ($\alpha(B)$) & E3 & sealed $T$-series\\
+period-2 orbit; present localization $100\%$ at $b=1$ ($\le 2.65\times10^{-13}$ others) & E4/E3 &
+Thm.~\ref{th:localization}\\
+per-bond stationarity $\le\balanceWorst$ (GMRES tolerance; direct $\sim3\times10^{-16}$) & E3 &
+Sec.~\ref{sec:nogo5} (i)\\
+$\Lambda=0$ kernel darkness $\sim\darknessWorst$ & E3 &
+Sec.~\ref{sec:nogo5} (ii)\\
+the $N=4\ldots8$ ladder, both arms; uniform reproduction & E3 &
+Sec.~\ref{sec:nogo5}; worst dev $\uniformWorstDev$\\
+RATE-1 slope and values tests FAIL & E3 & No-Go~\ref{nogo:rate1}\\
+Zero-Closure derivation of $S=1$ & E4 & Thm.~\ref{th:zero}; cert.~Z1--Z6\\
+$C_b=\tfrac{1}{24}\bm{J}_b^2(\bm{J}_b^2-2\,\mathbb{1})=P_b^{(2)}$ & E4 & Thm.~\ref{th:zero}; cert.~Z3 ($4.4\times10^{-16}$)\\
+1-body sandwich uniqueness (dipole forced) & E4 & Thm.~\ref{th:sandwich}; cert.~S1\\
+local spillover $\{\tfrac{7}{36},\tfrac12,\tfrac34\}$; $\tfrac{10}{3}$ & E4 & Thm.~\ref{th:spillover}; cert.~S2\\
+needle, point-defect class: ordered arrivals & E3-pending & Sec.~\ref{sec:scope}(iii); r2 engine conjugation defect ($0.509$); ordering robust, values pending fixed-assembly rerun\\
+needle, domain-wall class: verdict (C) no front, structural & E4/E3 & Sec.~\ref{sec:scope}(iii); $N=6$ exact + $N=8$ trajectories, certified engine; \emph{rescoped to block initial data} by r3.2\\
+needle, single-mismatch class: ordered sequential chain & E4/E3 & Sec.~\ref{sec:scope}(iii); r3.2 exact replication + locality $N{=}5,6,7$; peaks $(0.50,0.1532)\ldots$, speed $1.8$/bond, ratios $0.32$--$0.44$\\
+Eq.~(\ref{eq:arrow}) arrow-commutator identity $\sum(L^\dagger L-LL^\dagger)=-\sum[J,\Lambda]$ & E4 & Sec.~\ref{sec:algebra}; $8.9\times10^{-16}$\\
+parts agree on $\Ker$ ($J_q\psi=\Lambda_q\psi\Rightarrow L_q\psi=0$) & E4 & Sec.~\ref{sec:algebra}; chain level $1.2\times10^{-16}$\\
+T-MISMATCH: no common stationary state, $N\ge4$ & E4 & Sec.~\ref{sec:nogo5}; pre-registered, no dark state $N{=}4..7$; $N{=}3$ singlet boundary case\\
+dual T-MISMATCH $\mu_{\min}(N)$ Eq.~(\ref{eq:mumin})---quantitative margin corollary of the proved T-MISMATCH theorem (r3.5 demotion: no longer a blocking verification; extrapolation check only) & E3 & Sec.~\ref{sec:nogo5}; $(0.0677,\dots,0.2880)$ at $N{=}4..10$ ($N{=}10$ full $\mathbb{Z}_2{\times}\mathbb{Z}_2$ block sweep); $N{\ge}11$ optional (closed form computes $\sigma_{\min}$ exactly)\\
+$\mu_{\min}$ even--odd bifurcation; minimizer = first excited, $J{=}1$ even $N$/$J{=}0$ odd $N$ & E3 & Sec.~\ref{sec:nogo5}; $N{=}9/10$ agreement with parallel session registered as REPLICATION (values known prior); $N{\ge}11$ pre-registered\\
+closed-form leak $\ell_J(N)^2$, $\sigma_{\min}\sim\tfrac13\sqrt{2(N-1)}$, T-MISMATCH all $N{\ge}4$ & E4 (proved, r3.5/r3.6) & Eq.~(\ref{eq:closedleak}); exact rationals $N{=}2..12$; \emph{universal} (exact induction $N{\ge}8$ + enumeration $N{=}4..7$); variance identity $\ell_J^2=\operatorname{Var}_{\psi_J}(H)$; transfer proof in \texttt{proofs/\allowbreak leak\_\allowbreak closed\_\allowbreak form.tex}; r3.4 Schur strike reversed (basis artifact); exceptions $N{=}2,3$ registered\\
+symmetry-frame rule: no strike of an eigenstructure claim without the adapted-basis rotation test & process & appA r3.5/r3.6 pattern-note; two prior instances (r3.2 $\mu_{\min}$, r3.4 Schur) both prevented by the rule\\
+$0.8221$/$1.1408$ ``leak variants'' & STRUCK (D1+D2) & \texttt{r33\_\allowbreak verify.py:180} hardcoded literals vs.\ measured $1.0688/1.2344$; $N{=}3..6$ true $\sigma_{\min}$ values are $(0,\tfrac7{10},\tfrac35,\sqrt{8258}/91)$ (earlier $\tfrac{8258}{8281}$ was $\sigma_{\min}(6)^2$); literals remain STRUCK\\
+robustness margin $\|P_{\Ker^\perp}\varphi\|^2\ge\mu_{\min}(N)/(N-1)$ & E3 & Sec.~\ref{sec:nogo5}; ratios $0.008..0.032$, $N{=}4..10$; saturation in $N$ open\\
+open-expansion travelling profile; $\approx\tfrac12$ past freezing & E3 & Sec.~\ref{sec:nogo5}; replicated table, $H\equiv0$; identification with $\kappa_{\mathrm{past}}$ open\\
+$\tau_{\mathrm{step}}$ cadence scan ($\tau\in\{1,2,4,8\}$, $N{\le}5$) & E3 & r3.6 F4: monotone wavefront $M_0{<}M_1{<}M_2{<}M_3$ confirmed for $\tau\le2$, breaks at $\tau\in\{4,8\}$; $M_0/M_1(N{=}5)$ $=0.5714/0.5241/0.4795/0.5337$ ($\tau{=}8$ matches prior table's $0.5337$; $\tau{=}1$ outside the quoted $[0.475,0.534]$ band); $\tau{=}2$ is the $\gamma\tau{=}2$ reference cadence\\
+$\Ker$ exactly the stationary set ($16=4^2$ zero modes, $N{=}4$) & E4 & Sec.~\ref{sec:nogo5}; 40-fold gap $0.2245$ (r4.9); $\max\mathcal{D}^\dagger(\hat M)=+0.197$\\
+relaxation ladder $\lambda_N$, $N{=}3..7$ & E3 / E2-open & Eq.~(\ref{eq:ladder}); r10.2 Hurvich--Tsai $\mathrm{AIC}_c$ leaves $\lambda_\infty\in[0.075,0.175]$ vs.\ $0$ open\\
+domain-wall wake table (Simpson) $I_b$, $I_1/I_2=0.5337$ & E3 & Sec.~\ref{sec:scope}(iii); 6-digit certified match\\
+wake is interface-driven ($M_2(0)=5/9$ for every right half) & E4/E3 & Sec.~\ref{sec:scope}(iii); identities exact $2\times10^{-16}$, $<1\%$ direct test\\
+$\kappa_{\mathrm{past}}$ transfer to Link-1 profile & REF & Sec.~\ref{sec:scope}(iii); not $\tfrac12$ per bond under Link 1 alone; two-link NESS law stands (Thm.~\ref{th:kpast})\\
+$H_{\mathrm{XXX}}=\sum P_b^{(1)}-2(N-1)\mathbb{1}+3\hat M$ (exact full-space identity, r3.7) & E4 & Eq.~(\ref{eq:hxxx}); $2.6\times10^{-15}$ at $N=4$\\
+seed-Casimir identity, surd $\sqrt{12403/882}$, two-link completeness, Route~1 RED ($\beta\hat M$ kernel-blind) & E4 & App.~\ref{app:register} (r3.6--r3.7); \texttt{proofs/\allowbreak leak\_\allowbreak closed\_\allowbreak form.tex}\\
+Six-Row Primitive and Selection Ledger (P1--P6: containment $(\infty,1)$, $\sum\mathcal{D}^\dagger(P^2)=-\hat M$, O-0 branches, three-band $\mathcal{R}$) & E4/E3 & Sec.~\ref{sec:ledger} Table~\ref{tab:ledger} (r10.0--r10.2.1)\\
+on-$\Ker$ spectrum closed form ($x=(-3)^N$) & E4 & Eq.~(\ref{eq:hxxx}); exact diagonalization $N{=}2..8$\\
+$\smean/\tau\to G_H/2\bar M$ ($\tau$-linear strobe rate) & E4/E3 & Eq.~(\ref{eq:smearate})\\
+NESS flux profile $0.0158/0.0755/0.0158$ & E3 & Sec.~\ref{sec:nogo5} (middle bond $4.8\times$)\\
+strobe tracks the extension rate & REF & No-Go~\ref{nogo:rate1}\\
+strobe operator-independent & REF & No-Go~\ref{nogo:rate1}\\
+Einstein closure $G=\kappa_B\Theta$ & E2 &
+coupling \emph{calibrated} ($N$-dependent ratios)\\
+dark-energy scaling $\rho_{\mathrm{DE}}\sim(H/\Gamma)^2$ & E2 &
+requires the unexecuted Friedmann leg\\
+thread picture & E2 & structural-only (P1$+$P3 route)\\
+Planck-scale identification & E0 & anti-numerology guard applies\\
+Level-2 operator selection & open & consistency discriminator
+registered\\
+\bottomrule
+\end{longtable}
+
+\paragraph{The S3b readings, graded.}
+The five derivation claims of the framework's closure audit:
+\textbf{S3b-1} (causality/time from reconciliation) is
+derivation-grade with a \emph{technical} conditionality (the spectral
+completion T-2)---the derivation's structure is unconditional; its
+exactness is not yet. \textbf{S3b-2} ($\alpha(B)$ mechanism) is
+POSITIVE/mechanism-identified: the throttle route is impossible
+(No-Go~\ref{nogo:throttle}) and the generator NESS refill is
+confirmed. \textbf{S3b-3} (labeling) is heuristic, correctly
+downgraded. \textbf{S3b-4} (Einstein closure) is the honest weak
+point: the Section-5 derivation survives (readings (i), (ii)) but the
+coupling is calibrated, not derived---and this paper does not claim
+otherwise. \textbf{S3b-5} remains open.
+
+\paragraph{The empirical boundary, stated plainly.}
+The framework currently makes no numerical prediction that
+distinguishes it empirically from effective-field-theory
+descriptions at measured scales. Its claim is structural: given
+the algebra and the Initial Zero Condition, the stage, the
+constraint family, the shape of reconciliation, and its rate
+structure are derived, and the six natural alternatives are
+eliminated by theorem. No historical comparison is claimed.
+
+\paragraph{Distinguishing predictions (not yet accessible).}
+The boundary is one of accessibility, not absence. (i)~$\Lambda=0$
+\emph{exactly}, as the kernel-darkness reading of the generator
+steady state---standard physics treats the observed small value as
+a free parameter; a mechanistic small-nonzero $\Lambda$ would
+strike this reading. (ii)~$\alpha(B)$ as a \emph{state-dependent}
+effective coupling, distinguishable in principle in near-horizon
+or high-energy regimes. (iii)~The multipole tier structure with
+zero cross-mixing should appear in any substrate satisfying the
+constraint algebra, including engineered open systems near
+dissipative phase transitions. None is currently testable; none is
+claimed as established physics.

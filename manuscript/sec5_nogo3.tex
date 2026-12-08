@@ -1,0 +1,71 @@
+\section{No-Go III: Interfaces Cannot Fracture; the Wall Is Universal}
+\label{sec:nogo3}
+
+Two reconciled regions meeting at a cut: the natural expectation is
+either decoupling (the boxes separate) or generic mixing. Both are
+wrong. Let $K_{\ell_A}$ and $K_{\ell_B}$ be the constraint kernels of
+two sub-chains and $A_{16}^{(\ell_A,\ell_B)}$ the compressed master
+constraint on the 16-dimensional bi-cone space
+$K_{\ell_A}\otimes K_{\ell_B}$.
+
+\begin{nogo}[Static fracture]\label{nogo:fracture}
+The bi-cone interface cannot block-diagonalize into disconnected
+fractured boxes. For every $(\ell_A,\ell_B)\ge(2,2)$:
+$A_{16}$ has rank exactly 12 with nullity exactly 4 (the welded
+sub-chain kernel $K_{\ell_A+\ell_B}$); the Schur trace is universal,
+$\operatorname{Tr}A_{16}\equiv\tfrac{80}{9}$; and the multiplicity
+structure is the fixed pattern $5$--$3$--$3$--$1$ over the wall plus
+the 4-dimensional weld.
+\end{nogo}
+
+\begin{theorem}[Universal interface law]
+\label{th:interface}
+Across all \ifPairs{} exact certified $(\ell_A,\ell_B)$ pairs
+(integer-exact characteristic polynomials, out-of-sample certified
+through $\ell=12$, $N=24$): the eigenvalues of $A_{16}$ are exact
+rationals on the symmetric branch; the transfer operator obeys the
+quadratic identity $\mathcal{T}^2-8\mathcal{T}-48\,\mathbb{1}=0$; the
+$J{=}1$ sector carries quadratic irrationalities exactly on the
+asymmetric cuts ($\ifIrrationalPairs$ of $\ifPairs$ pairs, with
+discriminant $Q=(x_A+x_B+6)^2+8(x_A-x_B)^2$, $x=(-3)^\ell$); and the
+wall spectrum pinches geometrically to the universal projector
+$\tfrac{20}{27}P_{W_{12}}$ at rate $3^{-\ell}$ (measured tail exponent
+$1.093$ vs $\ln3=1.0986$).
+\end{theorem}
+
+\paragraph{Machine certificates.}
+The rank/weld/trace structure is recomputed from scratch at
+$(2,2)$, $(2,3)$, $(3,3)$, $(3,4)$ (certificates T3b/S3): rank 12
+(eigenvalue count above $10^{-9}$), weld nullity 4, trace
+$8.8888888889=80/9$ each, rebuilt from the integer VBS bases and
+the full constraint---not read from the sealed file. The sealed
+36-pair exact-rational table is E4 algebra (trace $80/9$, kernel
+equal to the welded kernel, and pattern $5$--$3$--$3$--$1{+}4$ on all
+pairs, T3a); the out-of-sample extension to $\ell\le12$ is a sealed
+\emph{numerical} certificate (E3), as is the fitted pinch exponent.
+The exact spectrum at $(2,2)$, $\{0^4,\tfrac23^5,\tfrac{25}{36}^3,
+\tfrac56^3,\tfrac{35}{36}^1\}$, sums to $80/9$ exactly (T3c). The
+pinch: symmetric-branch spread $\pinchSpreadEllTwo$ at $\ell=2$
+collapsing to $\pinchSpreadEllSeven$ at $\ell=7$ (Fig.~\ref{fig:pinch};
+T3d, T3e).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig1_interface_pinch.pdf}
+\caption{The interface pinch. The symmetric-branch wall-spectrum
+spread decays as $3^{-\ell}$ (tail rate $1.093$ vs $\ln 3$): the
+12-dimensional wall collapses onto the universal projector
+$\frac{20}{27}P_{W_{12}}$. Data: sealed interface-law table.}
+\label{fig:pinch}
+\end{figure}
+
+\paragraph{Reading.}
+The interface between two reconciled regions is neither a crack nor a
+homogenizer: it is a fixed 12-dimensional wall with a 4-dimensional
+weld, universal numbers ($\tfrac{80}{9}$, $\tfrac{20}{27}$, the
+$5$--$3$--$3$--$1$ pattern) that do not depend on the region sizes.
+This is the finite substrate's image of locality: \emph{a fixed local
+region with a fixed algebraic boundary}. The wall will reappear as the
+bright mirror of the kernel in Sec.~\ref{sec:nogo4}, and its
+brightness structure is what the causal probe of Sec.~\ref{sec:rates}
+saturates.

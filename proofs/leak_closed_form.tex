@@ -1,0 +1,282 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[
+  hidelinks,
+  bookmarks=false,
+  pdftitle={Closed form of the on-kernel spectrum and off-kernel leak of the Heisenberg XXX drive for the spin-1 AKLT chain: proof},
+  pdfauthor={Philip D. Efiong}
+]{hyperref}
+\newtheorem{lemma}{Lemma}
+\newtheorem*{claim}{Claim}
+\newcommand{\Ker}{\mathrm{Ker}}
+\newcommand{\scmin}{\sigma_{\min}}
+\begin{document}
+\title{Closed form of the on-kernel spectrum and off-kernel leak of
+$H_{\mathrm{XXX}}$ for the spin-1 AKLT chain: proof}
+\author{Philip D. Efiong}
+\date{December 2026\\[3pt]
+{\small Companion proof note to \emph{The Theory of Reconciliation}, Part~I, Paper~I\\
+ORCID: \href{https://orcid.org/0009-0001-8613-7969}{\texttt{0009-0001-8613-7969}}
+\quad$\cdot$\quad
+DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/zenodo.24982546}}}}
+\maketitle
+
+\section{Setup}
+Open chain of $N$ spin-1 sites, $N\ge2$. Bonds $b=0..N-2$ carry
+$P_b^{(1)}$ (projector onto the \emph{triplet}, i.e.\ bond
+$\mathbf{S}_b\cdot\mathbf{S}_{b+1}=-1$ channel; the bond spectrum of
+$\mathbf{S}\cdot\mathbf{S}$ is $-2,-1,+1$) and
+$P_b^{(2)}$ (projector onto $+1$). Paper~I's Eq.~(13) identity
+\[
+\mathbf{S}_b\cdot\mathbf{S}_{b+1}
+=P_b^{(1)}-2\cdot\mathbb{1}+3P_b^{(2)}
+\]
+holds channelwise. $H_{\mathrm{XXX}}=\sum_b \mathbf{S}_b\cdot
+\mathbf{S}_{b+1}=\sum_b P_b^{(1)}-2(N-1)\mathbb{1}+3\hat M$ with
+$\hat M=\sum_b P_b^{(2)}$, $\Ker_N=\bigcap_b\ker P_b^{(2)}$ the AKLT
+subspace (all bonds in $-2$ or $-1$: one valence singlet between
+each neighbor pair). $\Ker_N$ contains exactly one $J=0$ multiplet
+and one $J=1$ multiplet: the two unpaired virtual spin-$\tfrac12$
+ends combine to total spin $0$ or $1$.
+
+\section{Route (i): variance identity and Schur orthogonality}
+\begin{lemma}[$P_\Ker$ is an $\mathrm{SU}(2)$ scalar]
+Since $\Ker_N$ is $J$-multiplets only, $P_\Ker$ commutes with
+$J_{\mathrm{tot}}^2$ and $J_{\mathrm{tot}}^z$ (machine:
+$\|[P_\Ker,J^2]\|\le3\times10^{-14}$, $\|[P_\Ker,J^z]\|=0$,
+$N=4,5,6$).
+\end{lemma}
+Both $H_{\mathrm{XXX}}$ and $P_{\Ker^\perp}H_{\mathrm{XXX}}$ are
+scalars. Within $\Ker_N\cap S^z{=}0$ (dimension 2: $J=0,m=0$ and
+$J=1,m=0$), choose the $J$-adapted orthonormal basis
+$\{\psi_0,\psi_1\}$. Then
+$P_\Ker H\psi_J=\lambda_J\psi_J$ with
+$\lambda_J=\langle\psi_J|H|\psi_J\rangle$, and
+\[
+\ell_J(N)^2
+=\|(1-P_\Ker)H\psi_J\|^2
+=\langle H^2\rangle_{\psi_J}-\lambda_J^2
+=\operatorname{Var}_{\psi_J}(H_{\mathrm{XXX}}).
+\]
+\emph{The off-kernel leak is the energy variance of the AKLT edge
+multiplet.} Machine check: $|\text{var}-\ell^2|\le6\times10^{-14}$,
+$N=4..7$, both $J$. Orthogonality of the two leak columns
+\emph{inside $S^z{=}0$}: $(1-P_\Ker)H\psi_0$ has $J^2$-eigenvalue
+$0$ and $(1-P_\Ker)H\psi_1$ has $2$ (both remain in $S^z{=}0$);
+distinct Hermitian eigenvalues $\Rightarrow$ inner product $0$.
+\begin{claim}[basis artifact, r3.4 retracted note]
+$\mathrm{eigh}(\hat M|_{S^z=0})$ returns an \emph{arbitrary}
+orthonormal basis of the \emph{degenerate} $\ker\hat M$
+($\hat M\equiv0$ there), i.e.\ random $J$-mixtures; the raw Gram
+then shows off-diagonals up to $(\ell_0^2-\ell_1^2)/2\approx0.35$,
+while its \emph{eigenvalues} are basis-invariant and always equal
+$\{\ell_J^2\}$. Rotating by
+$\mathrm{eigh}(K^\top HK)$ restores diagonality to $\le6\times
+10^{-14}$. The r3.4 sentence ``Schur step false in the sector''
+evaluated the Gram in that un-rotated frame: same failure family as
+the r3.2 $\mu_{\min}$ strike (correct quantity, wrong frame).
+\end{claim}
+
+\section{Route (ii): AKLT transfer matrices}
+Virtual bond space $\mathbb{C}^2\otimes\mathbb{C}^2=V_{\mathrm{sing}}
+\oplus V_{\mathrm{trip}}$; AKLT tensors
+$A^{[+1]}=\sqrt{2/3}\,\sigma^+$,
+$A^{[0]}=\sqrt{1/3}\,\sigma^z$,
+$A^{[-1]}=-\sqrt{2/3}\,\sigma^-$. Double-layer transfers
+$T_O=\sum_{mn}\langle O\rangle$-weighted
+$A^{[m]}\!\otimes\!\bar A^{[n]}$ products. \textbf{All three
+transfer matrices are scalars on the two channels} (machine: to
+$10^{-16}$):
+\[
+T=\sum_m A^{[m]}\!\otimes\!\bar A^{[m]}:\quad
+(1,-\tfrac13),\qquad
+T_{P_1}=\tfrac23 T,\qquad
+T_{\mathrm{adj}}:\;(\tfrac49,\tfrac4{27}),
+\]
+i.e.\ $V^\top TV=\mathrm{diag}(1,-\tfrac13\mathbb{1}_3)$ etc.\
+Hence any bond-sum operator's $N$-site transfer is
+$\mathcal{T}^{(N)}_O=\alpha_O(N)P_{\mathrm{sing}}+
+\beta_O(N)P_{\mathrm{trip}}$ with $\alpha,\beta$ obtained by
+\emph{bond-pair counting} alone (positions do not matter): with
+$x=(-3)^N$,
+\begin{align*}
+S_1=\textstyle\sum_b P_b^{(1)}:\quad
+&\alpha_{S_1}=\tfrac{2(N-1)}{3},\qquad
+x\beta_{S_1}=-2(N-1),\\
+S_1^2:\quad
+&\alpha_{S_1^2}=\tfrac{2(N-1)(2N-1)}{9},\qquad
+x\beta_{S_1^2}=4N^2-30N+42,
+\end{align*}
+where $S_1^2$ counts $(N-1)$ diagonal bonds
+($\tfrac23,-\tfrac2x$), $2(N-2)$ ordered adjacent pairs
+($\tfrac49$, $\tfrac4{27}\cdot(-27)/x=-\tfrac4x$), and
+$(N-2)(N-3)$ ordered far pairs ($\tfrac49$, $\tfrac4x$) --- all in
+exact \texttt{Fraction} arithmetic (verified $N=2..12$).
+
+\subsection{Boundary contraction}
+Closing the two virtual ends into physical total spin $J$ weights
+$P_{\mathrm{trip}}$ vs $P_{\mathrm{sing}}$ by $r_J$ ($r_0=3$,
+$r_1=-1$); with $z_J=-x/r_J=(-3)^{N-\delta_{J,0}}$ every kernel
+expectation is
+\[
+\langle O\rangle_J=\frac{z_J\,\alpha_O(N)-x\,\beta_O(N)}{z_J-1}.
+\]
+Then
+\begin{align*}
+\lambda_J(N)&=\langle S_1\rangle_J
+=\tfrac{2(N-1)}{3}+\tfrac{8(N-1)}{3(z_J-1)},\\
+\ell_J(N)^2&=\langle S_1^2\rangle_J-\lambda_J(N)^2
+=\tfrac{2(N-1)}{9}
+-\tfrac{8(N-3)(8N-17)}{9(z_J-1)}
+-\tfrac{64(N-1)^2}{9(z_J-1)^2},
+\end{align*}
+the closed forms of Paper~I Eq.~(15) (\texttt{eq:closedleak}).
+Machine verification: \texttt{Fraction}-exact equality of the
+transfer route with the closed forms at every $N=2..12$, and
+agreement with direct sector diagonalization to $10^{-10}$ at
+$N=2..9$; the transfer derivation is therefore the missing proof.
+
+\section{Universality for all $N\ge4$ (r3.6, exact induction)}
+The sweep above enumerates a finite range; the universal statement
+needs the algebraic tail argument. Write $\ell_J^2(N)=\tfrac{2(N-1)}
+9-R_J(N)$ with $R_J$ rational in $z_J$. Four steps, all in exact
+\texttt{Fraction} arithmetic: (1) $|z_J-1|\ge3^{N-2}$ for every
+$N\ge2$, $J\in\{0,1\}$; (2) the numerators obey
+$8(N-3)(8N-17)\le64N^2$ and $64(N-1)^2\le64N^2$ for $N\ge4$; (3)
+$|R_J(N)|\le\tfrac{128N^2}{9\,3^{N-2}}$; (4)
+$h(N):=\tfrac{(N-1)3^{N-2}}{N^2}$ is strictly increasing
+($h(N+1)/h(N)=\tfrac{3N^3}{(N+1)^2(N-1)}>1$) with
+$h(8)=\tfrac{5103}{64}>64$, so
+$\tfrac{2(N-1)}9|R_J|^{-1}\ge \tfrac{1}{64}h(N)>1$ for every
+$N\ge8$: \emph{positivity for all $N\ge8$ with a three-line
+inequality, no enumeration}. Combined with the exact enumeration
+of $N=4..7$, \textbf{$\ell_J^2(N)>0$ for every finite $N\ge4$,
+both $J$, proved}. The exceptions are explicit:
+$\ell_0^2(2)=\ell_1^2(2)=\ell_0^2(3)=0$ (the $N=3$ singlet is
+dark because it is an eigenstate) and $\ell_1^2(3)=\tfrac{20}{49}$
+(the \emph{triplet} leak---at $N=3$ the pair is
+$(\ell_0^2,\ell_1^2)=(0,\tfrac{20}{49})$, values attached to
+their own multiplets).
+T-MISMATCH therefore fails exactly at $N=2$ (trivial) and the
+$N=3$ singlet, and holds everywhere else.
+
+\section{Seed-Casimir form of $H_{\mathrm{XXX}}$ (r3.6-B, E4)}
+With the bond dipole seed $X_{b,q}=(S_b-S_{b+1})_q$ of the cov3
+construction itself,
+\[
+X_b\!\cdot\!X_b=4\mathbb{1}-2\,(\mathbf{S}_b\!\cdot\!\mathbf{S}_{b+1})
+\quad\Longrightarrow\quad
+H_{\mathrm{XXX}}=2(N-1)\mathbb{1}-\tfrac12\textstyle\sum_b X_b\!\cdot\!X_b,
+\]
+exact on the whole $3^N$ space ($\le3\times10^{-14}$, $N=4,5,6$),
+no free coefficient: the transport Hamiltonian is the quadratic
+Casimir of the same seed whose Peirce sandwich generates
+reconciliation. Moreover the Hermitian scalars quadratic in the
+links are exactly two-dimensional:
+\[
+\sum_q\{J_q,\Lambda_q\}=0,\qquad
+\sum_q\Lambda_q^2=-\sum_qJ_q^2
+=-\big(\tfrac12P^{(2)}_b+\tfrac56P^{(1)}_b\big),
+\]
+\[
+\sum_q[J_q,\Lambda_q]=\tfrac53P^{(1)}_b-P^{(2)}_b,\qquad
+[H_{\mathrm{XXX}},P_\Ker]=\tfrac35\big[\textstyle\sum_b[J_q,\Lambda_q]_b,
+\,P_\Ker\big]
+\]
+(all to $10^{-15}$), so \emph{the entire kernel-breaking content
+of the transport is the Lie--Jordan commutator} (critic's route:
+$\|[\sum_b[J,\Lambda]_b,P_\Ker]\|_F=\sqrt{12403/882}
+=3.749981$ at $N=4$; the ``$3.75$'' of the prediction was the
+rounded $2.25\times\tfrac53$ convenience, exact value the surd).
+The variance slope is exact as an \emph{aggregate} identity:
+$\operatorname{Var}_{\psi_J}(H)=\ell_J^2(N)
+=\tfrac29(N-1)-R_J(N)$ by the closed form itself. Individual
+non-adjacent bond covariances do \emph{not} vanish (e.g.\ the
+$N=4$ singlet has $\operatorname{cov}(P^{(1)}_0,P^{(1)}_2)
+=0.2449$), and $T_{P^{(1)}}=\tfrac23T$ is a \emph{virtual-channel}
+identity holding with VBS (kernel) boundary conditions---an
+unqualified finite-$N$ reading is refuted by the $N=3$ fully
+antisymmetric singlet, for which every bond is $J=1$:
+$\langle P^{(1)}_0\rangle=\langle P^{(1)}_0P^{(1)}_1\rangle=1$,
+not $\tfrac23$ and $\tfrac49$. The r3.6 sentence ``every bulk
+covariance vanishes identically'' is retracted and replaced by
+the aggregate statement above (see the register's r3.7 entry).
+
+\section{Route 1: on-kernel uniqueness test (r3.7, run)}
+The critic's sharp form of the pre-registered question: is
+$H_{\mathrm{XXX}}$ the \emph{unique} $\mathrm{SU}(2)$-scalar,
+nearest-neighbour, Hermitian operator with the cov3 on-$K$
+action? Test the family
+$A(\alpha,\beta,\gamma)=\alpha\sum_bP^{(1)}_b+\beta\hat M
++\gamma\mathbb{1}$ ($\hat M=\sum_bP^{(2)}_b$ kernel-blind).
+Machine ($N=4,5,6$, residuals $\le6\times10^{-14}$):
+(1) $H_{\mathrm{XXX}}=\sum_bP^{(1)}_b+3\hat M-2(N-1)\mathbb{1}$
+on the \emph{full} space---Paper~I's Eq.~(13) on-$\Ker$ identity
+upgraded to an exact full-space identity (family seat
+$(1,3,-2(N{-}1))$, $\beta=3$ its coefficient); (2)
+$\operatorname{spec}(\sum_bP^{(1)}_b|\Ker)=\{\lambda_0\times1,
+\lambda_1\times3\}$, so on-$K$ data pin $\alpha$ and $\gamma$;
+(3) $\|\hat M|\Ker\|=2.3\times10^{-15}$: $\beta$ is
+\emph{invisible} on $K$. \textbf{Verdict: uniqueness fails by
+exactly one parameter}---the kernel-blind direction
+$\beta\hat M$. The seed-Casimir identity fixes $\beta=3$ only by
+importing the dipole seed $X$ itself (a declared Level-2 input).
+O-0 is thereby reduced to a single kernel-blind
+(V$_0$-block) selection parameter: \emph{reduced to one
+parameter, not dissolved}.
+
+\section{Two-link completeness of the seed Casimir (r3.7, E4)}
+The dipole seed $X_{b,q}=(S_b-S_{b+1})_q$ is \emph{purely
+off-diagonal} in the bond Peirce decomposition: $V_2$ and $V_0$
+are symmetric under bond site-exchange while $V_1$ and $X_{b,q}$
+are antisymmetric, so $P^{(J)}X_{b,q}P^{(J)}=0$ for all
+$J=0,1,2$ (and no $2\leftrightarrow0$ block, $|\Delta J|\le1$).
+With the two boundary links
+$\Lambda^{(2,1)}_{b,q}:=\tfrac12[P^{(2)},X_{b,q}]$ (closure
+boundary) and $\Lambda^{(1,0)}_{b,q}:=\tfrac12[P^{(0)},X_{b,q}]$
+(zero boundary), all to $\le5\times10^{-15}$:
+\[
+2\sum_q\Lambda^{(2,1)\dagger}\Lambda^{(2,1)}
+=P^{(2)}_b+\tfrac53P^{(1)}_b,\qquad
+2\sum_q\Lambda^{(1,0)\dagger}\Lambda^{(1,0)}
+=\tfrac43P^{(1)}_b+4P^{(0)}_b,
+\]
+\begin{align*}
+2\sum_q\big(\Lambda^{(2,1)\dagger}\Lambda^{(2,1)}
++\Lambda^{(1,0)\dagger}\Lambda^{(1,0)}\big)
+&=P^{(2)}_b+3P^{(1)}_b+4P^{(0)}_b\\
+&\equiv 2\mathbb{1}-\mathbf{S}_b\!\cdot\!\mathbf{S}_{b+1}
+=\tfrac12X_b\!\cdot\!X_b .
+\end{align*}
+The unprojected seed Casimir \emph{is} identically the sum of the
+two projected boundary-link quadratics; the
+``unprojected vs.\ projected'' residual of O-0 collapses onto the
+$V_0$ block (the $(1\!\leftrightarrow\!0)$ link alone), which is
+precisely the kernel-blind direction isolated by Route 1 above.
+
+\section{Consequences}
+\begin{enumerate}
+\item $\ell_J(N)^2>0$ for every finite $N\ge4$, both $J$, by the
+exact induction of the previous section (enumerated $N=4..7$,
+algebraic for all $N\ge8$; the $N=4..300$ sweep is superseded),
+with $\ell_0^2(2)=\ell_0^2(3)=0$ the registered exception
+boundaries and $\ell_1^2(3)=20/49$. Hence
+$\scmin((1-P_\Ker)H|_\Ker)=\min_J\ell_J(N)>0$ for all $N\ge4$:
+\textbf{T-MISMATCH holds for every finite $N\ge4$, proved},
+independent of any diagonalization ceiling ($N=11$ OOM
+irrelevant).
+\item $\scmin(N)^2\to\frac{2(N-1)}{9}$ from above/below by parity:
+the extensivity coefficient $\tfrac29$ is exact as the
+\emph{aggregate} slope of the closed form (the summed covariance
+structure is boundary-only through $\ell_J^2=\tfrac29(N-1)-R_J$);
+individual bulk covariances need not vanish (r3.7 retraction of
+the r3.6 wording; $T_{P^{(2)}}=0$ is the channelwise virtual-space
+statement); the leak is
+a \emph{physical} observable (energy fluctuation), not a
+diagnostic.
+\item The N=3 dark singlet and the vanishing leak are the same
+fact (variance $0$ $\Leftrightarrow$ eigenstate).
+\end{enumerate}
+\end{document}

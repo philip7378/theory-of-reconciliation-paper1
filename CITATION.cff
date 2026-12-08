@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, its certified datasets, or its verification suite, please cite it using the metadata below."
+type: software
+title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation"
+version: "1.0.0"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24982546"
+url: "https://github.com/philip7378/theory-of-reconciliation-paper1"
+repository-code: "https://github.com/philip7378/theory-of-reconciliation-paper1"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: "Efiong"
+    given-names: "Philip D."
+    orcid: "https://orcid.org/0009-0001-8613-7969"
+keywords:
+  - "The Theory of Reconciliation"
+  - "Algebraic Reconciliation"
+  - "mathematical physics"
+  - "spin-1 AKLT chain"
+  - "associative star-algebra"
+  - "Peirce decomposition"
+  - "Lindblad semigroup"
+  - "open quantum systems"
+  - "emergent time"
+abstract: >-
+  Paper I of The Theory of Reconciliation (Part I: Algebraic Reconciliation).
+  Starting from an associative unital *-algebra with local spin generators and
+  the Initial Zero Condition, this work derives the minimal valence substrate
+  (S = 1) and local violation projector P_b^(2) (Zero-Closure, Theorem 1),
+  establishes six No-Go theorems eliminating single-layer, isolated-link,
+  static-fracture, axial, one-link-throttled, and naive-bridge alternatives,
+  derives the unique two-link cov3 generator architecture, and proves the
+  Three-Rate Theorem of Causality: local saturation Gamma_sat = 1 and
+  operator-blind extension rates r = (1, 2/3, 1/3) (E4 machine-verified),
+  accompanied by the strobed NESS ladder law kappa_past = 1/2 (E3 measured).
+preferred-citation:
+  type: article
+  title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation: Associative Constraint Scaffolding, Two-Link Completion, and Universal Causal Extension Rates on a Spin-1 Valence Substrate"
+  authors:
+    - family-names: "Efiong"
+      given-names: "Philip D."
+      orcid: "https://orcid.org/0009-0001-8613-7969"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24982546"
+  url: "https://doi.org/10.5281/zenodo.24982546"

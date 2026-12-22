@@ -10,16 +10,19 @@
 **Author:** Philip D. Efiong ([ORCID: 0009-0001-8613-7969](https://orcid.org/0009-0001-8613-7969))  
 **Series:** *The Theory of Reconciliation* — Part I: *Algebraic Reconciliation* (Papers I–V)  
 **Zenodo DOI:** [10.5281/zenodo.24982546](https://doi.org/10.5281/zenodo.24982546)  
-**Primary Manuscript:** [`manuscript/main.pdf`](manuscript/main.pdf) (34 pages)  
-**Companion Analytical Proof Note:** [`proofs/leak_closed_form.pdf`](proofs/leak_closed_form.pdf) (5 pages)
+**Primary Manuscript:** [`manuscript/main.pdf`](manuscript/main.pdf) (34 pages, `v1.0.0` frozen under No-Retrofit)  
+**Companion Analytical Proof Note:** [`proofs/leak_closed_form.pdf`](proofs/leak_closed_form.pdf) (5 pages, `v1.0.0` frozen under No-Retrofit)  
+**Canonical Part I Errata & Audit Disposition Ledger:** **[`PART1_ERRATA.md`](PART1_ERRATA.md)** *(required reading alongside frozen `v1.0.0`)*
+
+> **Important Erratum Notice (No-Retrofit Policy):** Paper I `v1.0.0` (`manuscript/main.pdf`, `proofs/leak_closed_form.pdf`, LaTeX sources, and certified JSON datasets) is preserved byte-for-byte immutable for archival provenance. Readers should consult **[`PART1_ERRATA.md`](PART1_ERRATA.md)** for authoritative post-audit corrections and scope clarifications affecting Paper I — specifically: the trace-preserving effective-Hamiltonian master equation (`T1-1`, §6: $i\dot{\rho} = H_{\mathrm{eff}}\rho - \rho H_{\mathrm{eff}}^\dagger + i\sum_q L_q\rho L_q^\dagger$, already used by all numerical solvers), rank-1 dipole uniqueness scope in Theorem 3 (`T2-1`), $\hbar=1$ normalization dependence of Theorem 8 contractivity (`T2-5`), §10 alignment of Einstein closure and dark-energy scaling from `E2` to `E0` (`T2-6`), and companion proof-note notation clarifications (`T3-2`, `T3-5`, `T3-9`).
 
 ---
 
 ## Overview
 
-*The Theory of Reconciliation* separates its closed discrete-algebraic core (**Part I: *Algebraic Reconciliation***, Papers I–V) from its emergent coarse-grained continuum frontier (**Part II: *Continuum Reconciliation***, Papers VI–VII). Throughout the series, **reconciliation** is defined as *irreversible directed ordering, not alignment*: Lie (causal) link structure acting on Jordan (correlational) link structure via one-way transitions with vanishing reverse amplitudes ($P_b^{(2)} \to P_b^{(1)}$), establishing directed relational order across joined links before any background clock or spatial container exists.
+*The Theory of Reconciliation* separates its closed discrete-algebraic core (**Part I: *Algebraic Reconciliation***, Papers I–V) from its emergent coarse-grained continuum frontier (**Part II: *Continuum Reconciliation***, Paper VI onward). Throughout the series, **reconciliation** is defined as *irreversible directed ordering, not alignment*: Lie (causal) link structure acting on Jordan (correlational) link structure via one-way transitions with vanishing reverse amplitudes ($P_b^{(2)} \to P_b^{(1)}$), establishing directed relational order across joined links before any background clock or spatial container exists.
 
-Starting from two structural inputs—an associative unital $*$-algebra with local spin generators and the Initial Zero Condition—**Paper I** establishes:
+Starting from declared structural inputs—an associative unital $*$-algebra with local spin generators and the Initial Zero Condition—**Paper I** establishes:
 
 1. **Zero-Closure derivation (`Theorem 1`, E4):** Monogamy eliminates $S=\tfrac{1}{2}$, closure selects integer spins, and single-sector violation uniqueness forces $S=1$ with the exact idempotent violation detector $C_b = \tfrac{1}{24}\bm{J}_b^2(\bm{J}_b^2 - 2\,\mathbb{1}) = P_b^{(2)}$.
 2. **Six No-Go eliminations (`No-Gos I–VI`, E4/E3):** Eliminates single-layer/stacked constraint dynamics (kernel-blindness in Peirce $V_0$), isolated pure links and ad-hoc Kraus bundlings, static interface fracture (forced rank-12 wall + rank-4 weld, universal trace $80/9$), axial $U(1)$ quadrupole leakage, one-link scalar throttling, and the naive rate-to-strobe bridge (`RATE-1` split-level finding).
@@ -83,6 +86,7 @@ To regenerate the four vector figures in `manuscript/figures/` from `data/certif
 │   │                            # make_figures.py, supplemental checks, leak_closed_form.{tex,pdf}
 │   └── forensics/               # Historical r2 conjugation-defect forensic exhibit (non-certified)
 ├── verify_all.py                # One-command offline verification runner (85 checks + macro sync)
+├── PART1_ERRATA.md              # Canonical Part I post-audit errata & refuted-findings annex
 ├── SERIES_MAP_V3.md             # Canonical two-part series architecture & naming discipline
 ├── PAPER_CLAIM_REGISTER.md      # Sealed pre-prose claim register & chronological amendments
 ├── CITATION.cff                 # Machine-readable citation metadata (ORCID & Zenodo DOI)
